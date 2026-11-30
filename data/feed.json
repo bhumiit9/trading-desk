@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:06:18Z",
+ "updated": "2026-11-30T05:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-11-23",
   "pairs": {},
-  "checked_at": "2026-11-30T04:06:18Z"
+  "checked_at": "2026-11-30T05:05:17Z"
  },
  "conf": {
   "week_of": "2026-11-23",
-  "at": "2026-11-30T04:06:18Z",
+  "at": "2026-11-30T05:05:17Z",
   "items": {
    "AUDCHF buy": {
     "pair": "AUDCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.55665,
+    "price": 0.55621,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1966,7 +1966,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.58744,
+    "price": 0.58737,
     "trend": {
      "W": "bear",
      "D": "bear",
