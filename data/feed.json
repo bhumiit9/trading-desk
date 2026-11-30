@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T22:40:46Z",
+ "updated": "2026-11-30T04:06:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1816,54 +1816,12 @@
  "morning_sent": "2026-11-27",
  "watch": {
   "week_of": "2026-11-23",
-  "pairs": {
-   "AUDCHF": {
-    "key": "[\"buy\", [{\"hi\": 0.56202, \"lo\": 0.55753, \"tf\": \"W\"}]]",
-    "sent": [
-     "arrive:2026-11-24"
-    ],
-    "inside": false,
-    "side": "buy",
-    "status": "watching",
-    "price": 0.55596,
-    "price_at": "2026-11-27T22:40:46Z",
-    "checked_at": "2026-11-27T22:40:46Z",
-    "trend_1h": "bull",
-    "dist_pips": 16,
-    "arrived_at": "2026-11-22T23:00:00Z",
-    "shift": null,
-    "entry": null
-   },
-   "CADCHF": {
-    "key": "[\"sell\", [{\"hi\": 0.58867, \"lo\": 0.58684, \"tf\": \"W+D\"}]]",
-    "sent": [
-     "arrive:2026-11-24",
-     "early:1795532400",
-     "shift:1795532400",
-     "early:1795572000",
-     "early:1795636800",
-     "early:1795654800",
-     "entry:1795672800",
-     "shift:1795532400"
-    ],
-    "inside": true,
-    "side": "sell",
-    "status": "at_aoi",
-    "price": 0.58695,
-    "price_at": "2026-11-27T22:40:46Z",
-    "checked_at": "2026-11-27T22:40:46Z",
-    "trend_1h": "bull",
-    "dist_pips": 0,
-    "arrived_at": "2026-11-23T15:00:00Z",
-    "shift": null,
-    "entry": null
-   }
-  },
-  "checked_at": "2026-11-27T22:40:46Z"
+  "pairs": {},
+  "checked_at": "2026-11-30T04:06:18Z"
  },
  "conf": {
   "week_of": "2026-11-23",
-  "at": "2026-11-27T22:40:46Z",
+  "at": "2026-11-30T04:06:18Z",
   "items": {
    "AUDCHF buy": {
     "pair": "AUDCHF",
@@ -1872,7 +1830,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.55596,
+    "price": 0.55665,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2008,7 +1966,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.58695,
+    "price": 0.58744,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2108,7 +2066,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "shooting star/pin bar"
+      "why": "multiple rejections"
      },
      {
       "tf": "4H",
