@@ -1,64 +1,57 @@
 {
- "week_of": "2026-11-23",
- "label": "Week of 23 Nov",
- "updated": "2026-11-24T08:41:04Z",
+ "week_of": "2026-11-30",
+ "label": "Week of 30 Nov",
+ "updated": "2026-11-30T09:54:25Z",
  "yours": [],
  "claude": [
   {
-   "pair": "AUDCHF",
-   "side": "buy",
-   "aois": [
-    {
-     "lo": 0.55753,
-     "hi": 0.56202,
-     "tf": "W"
-    }
-   ],
-   "note": "Weekly uptrend, pulled back into weekly AOI; daily still falling"
-  },
-  {
-   "pair": "CADCHF",
+   "pair": "EURNZD",
    "side": "sell",
    "aois": [
     {
-     "lo": 0.58684,
-     "hi": 0.58867,
+     "lo": 2.001,
+     "hi": 2.00698,
+     "tf": "D"
+    }
+   ],
+   "note": "Daily downtrend at the top of a year-long range; rejected the D AOI (D engulfing 26 Nov, 4H pin 29 Nov), 1H shifted down 26 Nov. Wait for a 1H/2H engulfing; needs entry near 2.0089 for 1:2"
+  },
+  {
+   "pair": "GBPCHF",
+   "side": "sell",
+   "aois": [
+    {
+     "lo": 1.09568,
+     "hi": 1.0985,
      "tf": "W+D"
     }
    ],
-   "note": "Weekly downtrend, retraced up into W+D AOI; daily choppy"
+   "note": "Daily shifted down 24 Nov, retesting the break at the W+D AOI; wait for a 1H body close below ~1.0940"
+  },
+  {
+   "pair": "AUDNZD",
+   "side": "sell",
+   "aois": [
+    {
+     "lo": 1.2229,
+     "hi": 1.22865,
+     "tf": "W"
+    }
+   ],
+   "note": "Weekly shifted down 8 Nov; price at the weekly low now, sell only on a pullback into the W AOI (68 pips above)"
+  },
+  {
+   "pair": "GBPCAD",
+   "side": "buy",
+   "aois": [
+    {
+     "lo": 1.85882,
+     "hi": 1.8644,
+     "tf": "W"
+    }
+   ],
+   "note": "Weekly uptrend, daily falling toward the W AOI (~27 pips below); needs a daily shift up first"
   }
  ],
- "final": [
-  {
-   "pair": "AUDCHF",
-   "side": "buy",
-   "aois": [
-    {
-     "lo": 0.55753,
-     "hi": 0.56202,
-     "tf": "W"
-    }
-   ],
-   "from": [
-    "claude"
-   ],
-   "note": "Weekly uptrend, pulled back into weekly AOI; daily still falling"
-  },
-  {
-   "pair": "CADCHF",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 0.58684,
-     "hi": 0.58867,
-     "tf": "W+D"
-    }
-   ],
-   "from": [
-    "claude"
-   ],
-   "note": "Weekly downtrend, retraced up into W+D AOI; daily choppy"
-  }
- ]
+ "final": []
 }

@@ -1,0 +1,64 @@
+{
+ "week_of": "2026-11-23",
+ "label": "Week of 23 Nov",
+ "updated": "2026-11-24T08:41:04Z",
+ "yours": [],
+ "claude": [
+  {
+   "pair": "AUDCHF",
+   "side": "buy",
+   "aois": [
+    {
+     "lo": 0.55753,
+     "hi": 0.56202,
+     "tf": "W"
+    }
+   ],
+   "note": "Weekly uptrend, pulled back into weekly AOI; daily still falling"
+  },
+  {
+   "pair": "CADCHF",
+   "side": "sell",
+   "aois": [
+    {
+     "lo": 0.58684,
+     "hi": 0.58867,
+     "tf": "W+D"
+    }
+   ],
+   "note": "Weekly downtrend, retraced up into W+D AOI; daily choppy"
+  }
+ ],
+ "final": [
+  {
+   "pair": "AUDCHF",
+   "side": "buy",
+   "aois": [
+    {
+     "lo": 0.55753,
+     "hi": 0.56202,
+     "tf": "W"
+    }
+   ],
+   "from": [
+    "claude"
+   ],
+   "note": "Weekly uptrend, pulled back into weekly AOI; daily still falling"
+  },
+  {
+   "pair": "CADCHF",
+   "side": "sell",
+   "aois": [
+    {
+     "lo": 0.58684,
+     "hi": 0.58867,
+     "tf": "W+D"
+    }
+   ],
+   "from": [
+    "claude"
+   ],
+   "note": "Weekly downtrend, retraced up into W+D AOI; daily choppy"
+  }
+ ]
+}
