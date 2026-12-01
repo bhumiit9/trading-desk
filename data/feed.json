@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:05:19Z",
+ "updated": "2026-12-01T10:05:20Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-01T09:05:19Z"
+  "checked_at": "2026-12-01T10:05:20Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-01T09:05:19Z",
+  "at": "2026-12-01T10:05:20Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.00634,
+    "price": 2.00623,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1972,7 +1972,7 @@
     "grade": "B+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.09718,
+    "price": 1.09784,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2113,11 +2113,11 @@
    "AUDNZD sell": {
     "pair": "AUDNZD",
     "side": "sell",
-    "score": 30,
+    "score": 40,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.22329,
+    "price": 1.222,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2136,7 +2136,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 1.22290-1.22865"
+      "why": "This or last week's candle reached the AOI 1.22290-1.22865"
      },
      {
       "tf": "W",
@@ -2215,7 +2215,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
@@ -2252,11 +2253,11 @@
    "GBPCAD buy": {
     "pair": "GBPCAD",
     "side": "buy",
-    "score": 25,
+    "score": 35,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.86432,
+    "price": 1.86514,
     "trend": {
      "W": "bull",
      "D": "bear",
@@ -2275,7 +2276,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 1.85882-1.86440"
+      "why": "This or last week's candle reached the AOI 1.85882-1.86440"
      },
      {
       "tf": "W",
@@ -2353,7 +2354,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bullish engulfing (2 bodies)"
      },
      {
       "tf": "4H",
