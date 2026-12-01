@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:05:19Z",
+ "updated": "2026-12-01T06:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-01T05:05:19Z"
+  "checked_at": "2026-12-01T06:05:17Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-01T05:05:19Z",
+  "at": "2026-12-01T06:05:17Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.00455,
+    "price": 2.0041,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1972,7 +1972,7 @@
     "grade": "D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.09773,
+    "price": 1.09781,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2114,8 +2114,8 @@
     "score": 10,
     "grade": "below D+",
     "where": "away",
-    "dist_pips": 10,
-    "price": 1.22188,
+    "dist_pips": 20,
+    "price": 1.22094,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2248,11 +2248,11 @@
    "GBPCAD buy": {
     "pair": "GBPCAD",
     "side": "buy",
-    "score": 35,
+    "score": 25,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.86198,
+    "price": 1.86153,
     "trend": {
      "W": "bull",
      "D": "bear",
@@ -2349,8 +2349,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "hammer/pin bar"
+      "ok": false
      },
      {
       "tf": "4H",
