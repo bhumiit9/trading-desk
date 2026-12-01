@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:05:17Z",
+ "updated": "2026-12-01T09:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-01T08:05:17Z"
+  "checked_at": "2026-12-01T09:05:19Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-01T08:05:17Z",
+  "at": "2026-12-01T09:05:19Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.00681,
+    "price": 2.00634,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1972,7 +1972,7 @@
     "grade": "B+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.09702,
+    "price": 1.09718,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2113,11 +2113,11 @@
    "AUDNZD sell": {
     "pair": "AUDNZD",
     "side": "sell",
-    "score": 10,
+    "score": 30,
     "grade": "below D+",
-    "where": "away",
-    "dist_pips": 7,
-    "price": 1.22221,
+    "where": "in",
+    "dist_pips": 0,
+    "price": 1.22329,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2135,7 +2135,8 @@
       "tf": "W",
       "name": "At or rejected the AOI",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Price is in the AOI 1.22290-1.22865"
      },
      {
       "tf": "W",
@@ -2153,7 +2154,8 @@
       "tf": "W",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "PSP 1.2288 inside the AOI was rejected"
      },
      {
       "tf": "W",
@@ -2254,7 +2256,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.86333,
+    "price": 1.86432,
     "trend": {
      "W": "bull",
      "D": "bear",
