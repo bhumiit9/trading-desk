@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:05:19Z",
+ "updated": "2026-12-02T10:05:16Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-02T09:05:19Z"
+  "checked_at": "2026-12-02T10:05:16Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-02T09:05:19Z",
+  "at": "2026-12-02T10:05:16Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 45,
+    "score": 50,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 2.00089,
+    "price": 2.00025,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1886,7 +1886,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 2.00100-2.00698"
+      "why": "Today or yesterday's candle reached the AOI 2.00100-2.00698"
      },
      {
       "tf": "D",
@@ -1922,7 +1922,8 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (2.0015) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -1971,7 +1972,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10426,
+    "price": 1.10516,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2112,7 +2113,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.22149,
+    "price": 1.22145,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2254,7 +2255,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.85684,
+    "price": 1.85595,
     "trend": {
      "W": "bull",
      "D": "bear",
