@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:05:21Z",
+ "updated": "2026-12-02T02:05:24Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-01T16:05:21Z"
+  "checked_at": "2026-12-02T02:05:24Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-01T16:05:21Z",
+  "at": "2026-12-02T02:05:24Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 55,
+    "score": 50,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 2.00255,
+    "price": 2.00035,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1886,7 +1886,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 2.00100-2.00698"
+      "why": "Today or yesterday's candle reached the AOI 2.00100-2.00698"
      },
      {
       "tf": "D",
@@ -1898,8 +1898,7 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bearish engulfing (1 bodies)"
+      "ok": false
      },
      {
       "tf": "D",
@@ -1923,14 +1922,15 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (2.0017) and closed on the trade side"
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bearish engulfing (4 bodies)"
+      "why": "bearish engulfing (2 bodies)"
      },
      {
       "tf": "4H",
@@ -1968,11 +1968,11 @@
    "GBPCHF sell": {
     "pair": "GBPCHF",
     "side": "sell",
-    "score": 60,
+    "score": 50,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10253,
+    "price": 1.10275,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2048,8 +2048,7 @@
       "tf": "D",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": true,
-      "why": "PSP 1.0958 inside the AOI was rejected"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2110,11 +2109,11 @@
    "AUDNZD sell": {
     "pair": "AUDNZD",
     "side": "sell",
-    "score": 40,
+    "score": 60,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.22257,
+    "price": 1.2191,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2213,7 +2212,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "multiple rejections"
+      "why": "evening star"
      },
      {
       "tf": "4H",
@@ -2237,24 +2236,26 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "1H body closed below 1.2209"
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "4H bearish engulfing"
      }
     ]
    },
    "GBPCAD buy": {
     "pair": "GBPCAD",
     "side": "buy",
-    "score": 35,
+    "score": 25,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.85639,
+    "price": 1.85741,
     "trend": {
      "W": "bull",
      "D": "bear",
@@ -2351,8 +2352,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bullish engulfing (2 bodies)"
+      "ok": false
      },
      {
       "tf": "4H",
