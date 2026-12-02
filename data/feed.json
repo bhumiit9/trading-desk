@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:05:19Z",
+ "updated": "2026-12-02T15:05:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-02T14:05:19Z"
+  "checked_at": "2026-12-02T15:05:18Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-02T14:05:19Z",
+  "at": "2026-12-02T15:05:18Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
     "score": 35,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 2.00191,
+    "price": 1.99917,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1886,7 +1886,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 2.00100-2.00698"
+      "why": "Today or yesterday's candle reached the AOI 2.00100-2.00698"
      },
      {
       "tf": "D",
@@ -1970,7 +1970,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10736,
+    "price": 1.10638,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2107,11 +2107,11 @@
    "AUDNZD sell": {
     "pair": "AUDNZD",
     "side": "sell",
-    "score": 50,
+    "score": 30,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.2231,
+    "price": 1.22426,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2233,15 +2233,13 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": true,
-      "why": "1H body closed below 1.2209"
+      "ok": false
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "4H bearish engulfing"
+      "ok": false
      }
     ]
    },
@@ -2252,7 +2250,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.8556,
+    "price": 1.8527,
     "trend": {
      "W": "bull",
      "D": "bear",
