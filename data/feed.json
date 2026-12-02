@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:05:19Z",
+ "updated": "2026-12-02T05:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-02T04:05:19Z"
+  "checked_at": "2026-12-02T05:05:19Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-02T04:05:19Z",
+  "at": "2026-12-02T05:05:19Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.9991,
+    "price": 1.99965,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1972,7 +1972,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10264,
+    "price": 1.10238,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2113,7 +2113,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.2201,
+    "price": 1.22092,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2255,7 +2255,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.85723,
+    "price": 1.85662,
     "trend": {
      "W": "bull",
      "D": "bear",
