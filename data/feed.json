@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:05:18Z",
+ "updated": "2026-12-03T03:42:50Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-02T16:05:18Z"
+  "checked_at": "2026-12-03T03:42:50Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-02T16:05:18Z",
+  "at": "2026-12-03T03:42:51Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 35,
+    "score": 60,
     "grade": "below D+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 1.99978,
+    "price": 2.00171,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1886,7 +1886,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Today or yesterday's candle reached the AOI 2.00100-2.00698"
+      "why": "Price is in the AOI 2.00100-2.00698"
      },
      {
       "tf": "D",
@@ -1898,7 +1898,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "evening star"
      },
      {
       "tf": "D",
@@ -1922,13 +1923,15 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (2.0012) and closed on the trade side"
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (3 bodies)"
      },
      {
       "tf": "4H",
@@ -1970,7 +1973,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10581,
+    "price": 1.10511,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2107,11 +2110,11 @@
    "AUDNZD sell": {
     "pair": "AUDNZD",
     "side": "sell",
-    "score": 30,
+    "score": 35,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.22349,
+    "price": 1.22589,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2227,7 +2230,8 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Round number 1.225 inside the AOI was rejected"
      },
      {
       "tf": "Entry",
@@ -2246,11 +2250,11 @@
    "GBPCAD buy": {
     "pair": "GBPCAD",
     "side": "buy",
-    "score": 25,
+    "score": 20,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.85316,
+    "price": 1.8499,
     "trend": {
      "W": "bull",
      "D": "bear",
@@ -2365,8 +2369,7 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": true,
-      "why": "Round number 1.86 inside the AOI was rejected"
+      "ok": false
      },
      {
       "tf": "Entry",
