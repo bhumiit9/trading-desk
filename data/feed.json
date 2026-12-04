@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:05:18Z",
+ "updated": "2026-12-04T10:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-04T09:05:18Z"
+  "checked_at": "2026-12-04T10:05:19Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-04T09:05:18Z",
+  "at": "2026-12-04T10:05:19Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.0114,
+    "price": 2.01386,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1972,7 +1972,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10434,
+    "price": 1.10388,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2111,9 +2111,9 @@
     "side": "sell",
     "score": 65,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.22486,
+    "price": 1.22223,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2132,7 +2132,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 1.22290-1.22865"
+      "why": "This or last week's candle reached the AOI 1.22290-1.22865"
      },
      {
       "tf": "W",
@@ -2212,7 +2212,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bearish engulfing (7 bodies)"
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
@@ -2256,7 +2256,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.84567,
+    "price": 1.84634,
     "trend": {
      "W": "bull",
      "D": "bear",
