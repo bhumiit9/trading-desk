@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:05:25Z",
+ "updated": "2026-12-04T06:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-04T05:05:25Z"
+  "checked_at": "2026-12-04T06:05:17Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-04T05:05:25Z",
+  "at": "2026-12-04T06:05:17Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
     "score": 55,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 2.00514,
+    "price": 2.00761,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1886,7 +1886,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 2.00100-2.00698"
+      "why": "Today or yesterday's candle reached the AOI 2.00100-2.00698"
      },
      {
       "tf": "D",
@@ -1972,7 +1972,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10328,
+    "price": 1.10206,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2109,11 +2109,11 @@
    "AUDNZD sell": {
     "pair": "AUDNZD",
     "side": "sell",
-    "score": 45,
+    "score": 65,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.22461,
+    "price": 1.22248,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2132,7 +2132,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 1.22290-1.22865"
+      "why": "This or last week's candle reached the AOI 1.22290-1.22865"
      },
      {
       "tf": "W",
@@ -2212,7 +2212,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "shooting star/pin bar"
+      "why": "bearish engulfing (7 bodies)"
      },
      {
       "tf": "4H",
@@ -2237,13 +2237,15 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "2H body closed below 1.2247"
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "4H bearish engulfing"
      }
     ]
    },
@@ -2254,7 +2256,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.84845,
+    "price": 1.8482,
     "trend": {
      "W": "bull",
      "D": "bear",
