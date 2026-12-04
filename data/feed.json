@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:05:18Z",
+ "updated": "2026-12-04T14:03:09Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-11-30",
   "pairs": {},
-  "checked_at": "2026-12-04T13:05:18Z"
+  "checked_at": "2026-12-04T14:03:09Z"
  },
  "conf": {
   "week_of": "2026-11-30",
-  "at": "2026-12-04T13:05:18Z",
+  "at": "2026-12-04T14:03:09Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 55,
+    "score": 45,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.01069,
+    "price": 2.01056,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1929,8 +1929,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bearish engulfing (1 bodies)"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1972,7 +1971,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.10602,
+    "price": 1.10565,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2113,7 +2112,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.22354,
+    "price": 1.22436,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2256,7 +2255,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.84907,
+    "price": 1.84412,
     "trend": {
      "W": "bull",
      "D": "bear",
