@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:05:02Z",
+ "updated": "2026-12-06T08:22:00Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1821,7 +1821,7 @@
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-06T08:05:02Z",
+  "at": "2026-12-06T08:22:00Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -2025,7 +2025,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 0.92250-0.92600"
+      "why": "Price is in the AOI 0.92350-0.92650"
      },
      {
       "tf": "D",
@@ -2129,7 +2129,8 @@
       "tf": "W",
       "name": "At or rejected the AOI",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Price is in the AOI 2.00900-2.01500"
      },
      {
       "tf": "W",
@@ -2166,8 +2167,7 @@
       "tf": "D",
       "name": "At or rejected the AOI",
       "pts": 10,
-      "ok": true,
-      "why": "Price is in the AOI 2.01000-2.01600"
+      "ok": false
      },
      {
       "tf": "D",

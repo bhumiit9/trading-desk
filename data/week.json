@@ -1,7 +1,7 @@
 {
  "week_of": "2026-12-07",
  "label": "Week of 7 Dec",
- "updated": "2026-12-06T08:05:02Z",
+ "updated": "2026-12-06T08:22:00Z",
  "yours": [],
  "claude": [
   {
@@ -14,31 +14,36 @@
      "tf": "W"
     }
    ],
-   "note": "W sell AOI at 2025 body structure; D bull into it. Wait W/D rejection + 4H/1H shift"
+   "note": "W: 2022-25 downtrend, 2025-26 base, breakout week into 2025 W bodies (sell AOI). D: 8 bull days, no D structure above. Wait W/D rejection + 4H/1H shift. Target: D 0.5868-0.5890 (old range top)"
   },
   {
    "pair": "EURCHF",
    "side": "sell",
    "aois": [
     {
-     "lo": 0.9225,
-     "hi": 0.926,
+     "lo": 0.9235,
+     "hi": 0.9265,
+     "tf": "D"
+    },
+    {
+     "lo": 0.933,
+     "hi": 0.9355,
      "tf": "D"
     }
    ],
-   "note": "W+D bear, retrace into broken D support. Wait rejection + shift"
+   "note": "W messy range 0.90-0.95. D: drop from 0.948 Oct, Oct-Nov range, bounce into D sell AOI 0.9235-0.9265; next D sell AOI 0.9330-0.9355. Wait rejection + shift. Target: D 0.9145-0.9170"
   },
   {
    "pair": "EURNZD",
    "side": "sell",
    "aois": [
     {
-     "lo": 2.01,
-     "hi": 2.016,
-     "tf": "D"
+     "lo": 2.009,
+     "hi": 2.015,
+     "tf": "W"
     }
    ],
-   "note": "Top of W range 1.95-2.02, D at resistance. Wait rejection + shift"
+   "note": "W range 1.95-2.03 since 2025. W+D sell AOI 2.0090-2.0150 (Jun, Sep-Oct, Nov D tops). Wait rejection + shift. Target: range floor D 1.9575-1.9625"
   }
  ],
  "final": []
