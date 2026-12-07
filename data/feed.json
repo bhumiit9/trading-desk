@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:05:19Z",
+ "updated": "2026-12-07T06:05:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-07T05:05:19Z"
+  "checked_at": "2026-12-07T06:05:18Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-07T05:05:19Z",
+  "at": "2026-12-07T06:05:18Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59961,
+    "price": 0.59967,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1967,7 +1967,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92352,
+    "price": 0.92372,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2104,11 +2104,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 25,
+    "score": 35,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.01299,
+    "price": 2.01253,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2205,7 +2205,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (1 bodies)"
      },
      {
       "tf": "4H",
