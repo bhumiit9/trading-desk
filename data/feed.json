@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:05:21Z",
+ "updated": "2026-12-08T04:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-07T16:05:21Z"
+  "checked_at": "2026-12-08T04:05:17Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-07T16:05:22Z",
+  "at": "2026-12-08T04:05:17Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.5984,
+    "price": 0.59823,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1926,7 +1926,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bearish engulfing (1 bodies)"
+      "why": "bearish engulfing (6 bodies)"
      },
      {
       "tf": "4H",
@@ -1966,14 +1966,14 @@
    "EURCHF sell": {
     "pair": "EURCHF",
     "side": "sell",
-    "score": 40,
+    "score": 15,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 0.92567,
+    "price": 0.92722,
     "trend": {
      "W": "bear",
-     "D": "bear",
+     "D": "bull",
      "4H": "bull"
     },
     "boxes": [
@@ -2018,22 +2018,19 @@
       "tf": "D",
       "name": "In favor",
       "pts": 10,
-      "ok": true,
-      "why": "Bearish structure"
+      "ok": false
      },
      {
       "tf": "D",
       "name": "At or rejected the AOI",
       "pts": 10,
-      "ok": true,
-      "why": "Price is in the AOI 0.92350-0.92650"
+      "ok": false
      },
      {
       "tf": "D",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (0.92416) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2111,7 +2108,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.01233,
+    "price": 2.01063,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2209,7 +2206,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bearish engulfing (1 bodies)"
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
@@ -2228,7 +2225,7 @@
       "name": "Round number level",
       "pts": 5,
       "ok": true,
-      "why": "Round number 2.01 inside the AOI was rejected"
+      "why": "Round number 2.015 inside the AOI was rejected"
      },
      {
       "tf": "Entry",
