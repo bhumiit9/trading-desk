@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:05:18Z",
+ "updated": "2026-12-08T06:05:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-08T05:05:18Z"
+  "checked_at": "2026-12-08T06:05:18Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-08T05:05:18Z",
+  "at": "2026-12-08T06:05:18Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 35,
+    "score": 25,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59849,
+    "price": 0.59852,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1925,8 +1925,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bearish engulfing (6 bodies)"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1970,7 +1969,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92748,
+    "price": 0.92762,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2108,7 +2107,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.01115,
+    "price": 2.01061,
     "trend": {
      "W": "bear",
      "D": "bull",
