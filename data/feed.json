@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:05:25Z",
+ "updated": "2026-12-08T10:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-08T09:05:25Z"
+  "checked_at": "2026-12-08T10:05:17Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-08T09:05:25Z",
+  "at": "2026-12-08T10:05:17Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 25,
+    "score": 5,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59976,
+    "price": 0.59992,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1950,15 +1950,13 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": true,
-      "why": "2H body closed below 0.59865"
+      "ok": false
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "4H bearish engulfing"
+      "ok": false
      }
     ]
    },
@@ -1969,7 +1967,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92773,
+    "price": 0.928,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2107,7 +2105,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.01031,
+    "price": 2.00995,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2224,7 +2222,7 @@
       "name": "Round number level",
       "pts": 5,
       "ok": true,
-      "why": "Round number 2.015 inside the AOI was rejected"
+      "why": "Round number 2.01 inside the AOI was rejected"
      },
      {
       "tf": "Entry",
