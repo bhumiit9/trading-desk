@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:05:17Z",
+ "updated": "2026-12-08T05:05:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-08T04:05:17Z"
+  "checked_at": "2026-12-08T05:05:18Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-08T04:05:17Z",
+  "at": "2026-12-08T05:05:18Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59823,
+    "price": 0.59849,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1970,7 +1970,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92722,
+    "price": 0.92748,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2108,7 +2108,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.01063,
+    "price": 2.01115,
     "trend": {
      "W": "bear",
      "D": "bull",
