@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:50:09Z",
+ "updated": "2026-12-09T04:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-09T01:50:09Z"
+  "checked_at": "2026-12-09T04:05:19Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-09T01:50:09Z",
+  "at": "2026-12-09T04:05:19Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 5,
+    "score": 15,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.60045,
+    "price": 0.60072,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1925,7 +1925,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (1 bodies)"
      },
      {
       "tf": "4H",
@@ -1967,7 +1968,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92955,
+    "price": 0.92937,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2100,15 +2101,15 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 45,
-    "grade": "below D+",
+    "score": 80,
+    "grade": "C+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99824,
+    "price": 2.00289,
     "trend": {
      "W": "bear",
      "D": "bull",
-     "4H": "bull"
+     "4H": "bear"
     },
     "boxes": [
      {
@@ -2190,13 +2191,15 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Bearish structure"
      },
      {
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (2.006) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2228,13 +2231,15 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "2H body closed below 1.9965"
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "4H bearish engulfing"
      }
     ]
    }
