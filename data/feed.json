@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:05:18Z",
+ "updated": "2026-12-09T16:05:20Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-09T15:05:18Z"
+  "checked_at": "2026-12-09T16:05:20Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-09T15:05:18Z",
+  "at": "2026-12-09T16:05:20Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59861,
+    "price": 0.59782,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1952,7 +1952,7 @@
       "name": "Shift of structure",
       "pts": 10,
       "ok": true,
-      "why": "1H body closed below 0.59911"
+      "why": "2H body closed below 0.59911"
      },
      {
       "tf": "Entry",
@@ -1970,7 +1970,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92983,
+    "price": 0.92894,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2107,7 +2107,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00149,
+    "price": 2.00211,
     "trend": {
      "W": "bear",
      "D": "bull",
