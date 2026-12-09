@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:05:20Z",
+ "updated": "2026-12-09T01:50:09Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-08T16:05:20Z"
+  "checked_at": "2026-12-09T01:50:09Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-08T16:05:20Z",
+  "at": "2026-12-09T01:50:09Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59917,
+    "price": 0.60045,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1963,11 +1963,11 @@
    "EURCHF sell": {
     "pair": "EURCHF",
     "side": "sell",
-    "score": 15,
+    "score": 10,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92863,
+    "price": 0.92955,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2081,8 +2081,7 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": true,
-      "why": "Round number 0.925 inside the AOI was rejected"
+      "ok": false
      },
      {
       "tf": "Entry",
@@ -2101,11 +2100,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 25,
+    "score": 45,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 2.01197,
+    "price": 1.99824,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2124,7 +2123,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 2.00900-2.01500"
+      "why": "This or last week's candle reached the AOI 2.00900-2.01500"
      },
      {
       "tf": "W",
@@ -2172,7 +2171,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "evening star"
      },
      {
       "tf": "D",
@@ -2202,7 +2202,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (1 bodies)"
      },
      {
       "tf": "4H",
