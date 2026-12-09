@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:05:24Z",
+ "updated": "2026-12-09T15:05:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-09T14:05:24Z"
+  "checked_at": "2026-12-09T15:05:18Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-09T14:05:24Z",
+  "at": "2026-12-09T15:05:18Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 15,
+    "score": 35,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.60025,
+    "price": 0.59861,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1951,13 +1951,15 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "1H body closed below 0.59911"
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "4H bearish engulfing"
      }
     ]
    },
@@ -1968,7 +1970,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.93025,
+    "price": 0.92983,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2105,7 +2107,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00415,
+    "price": 2.00149,
     "trend": {
      "W": "bear",
      "D": "bull",
