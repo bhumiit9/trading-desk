@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:05:17Z",
+ "updated": "2026-12-10T10:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-10T09:05:17Z"
+  "checked_at": "2026-12-10T10:05:17Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-10T09:05:17Z",
+  "at": "2026-12-10T10:05:17Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 65,
+    "score": 55,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.5981,
+    "price": 0.59976,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1927,8 +1927,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "shooting star/pin bar"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1969,15 +1968,15 @@
    "EURCHF sell": {
     "pair": "EURCHF",
     "side": "sell",
-    "score": 20,
+    "score": 25,
     "grade": "below D+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 0.93037,
+    "price": 0.93285,
     "trend": {
      "W": "bear",
      "D": "bull",
-     "4H": "bear"
+     "4H": "bull"
     },
     "boxes": [
      {
@@ -2057,8 +2056,7 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": true,
-      "why": "Bearish structure"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2070,7 +2068,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (1 bodies)"
      },
      {
       "tf": "4H",
@@ -2088,7 +2087,8 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Round number 0.93 inside the AOI was rejected"
      },
      {
       "tf": "Entry",
@@ -2111,7 +2111,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00777,
+    "price": 2.00783,
     "trend": {
      "W": "bear",
      "D": "bull",
