@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:05:17Z",
+ "updated": "2026-12-10T08:05:25Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-10T07:05:17Z"
+  "checked_at": "2026-12-10T08:05:25Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-10T07:05:17Z",
+  "at": "2026-12-10T08:05:25Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.59614,
+    "price": 0.59602,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1973,7 +1973,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92715,
+    "price": 0.92738,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2109,9 +2109,9 @@
     "side": "sell",
     "score": 75,
     "grade": "D+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 2.00754,
+    "price": 2.01003,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2130,7 +2130,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "This or last week's candle reached the AOI 2.00900-2.01500"
+      "why": "Price is in the AOI 2.00900-2.01500"
      },
      {
       "tf": "W",
