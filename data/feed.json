@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:51:20Z",
+ "updated": "2026-12-10T04:05:23Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,24 +1817,24 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-09T17:51:20Z"
+  "checked_at": "2026-12-10T04:05:23Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-09T17:51:20Z",
+  "at": "2026-12-10T04:05:23Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 35,
+    "score": 65,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 0.59763,
+    "price": 0.59615,
     "trend": {
      "W": "bull",
      "D": "bull",
-     "4H": "bull"
+     "4H": "bear"
     },
     "boxes": [
      {
@@ -1895,7 +1895,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (3 bodies)"
      },
      {
       "tf": "D",
@@ -1913,7 +1914,8 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Bearish structure"
      },
      {
       "tf": "4H",
@@ -1926,13 +1928,14 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bearish engulfing (1 bodies)"
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "PSP 0.59787 was rejected"
      },
      {
       "tf": "4H",
@@ -1966,15 +1969,15 @@
    "EURCHF sell": {
     "pair": "EURCHF",
     "side": "sell",
-    "score": 10,
+    "score": 20,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92912,
+    "price": 0.92756,
     "trend": {
      "W": "bear",
      "D": "bull",
-     "4H": "bull"
+     "4H": "bear"
     },
     "boxes": [
      {
@@ -2054,7 +2057,8 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Bearish structure"
      },
      {
       "tf": "4H",
@@ -2103,11 +2107,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 70,
+    "score": 75,
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00213,
+    "price": 2.00432,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2200,14 +2204,14 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (2.0058) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
@@ -2240,7 +2244,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "4H bearish engulfing"
+      "why": "2H bearish engulfing"
      }
     ]
    }
