@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:05:18Z",
+ "updated": "2026-12-10T14:05:21Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-10T13:05:18Z"
+  "checked_at": "2026-12-10T14:05:21Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-10T13:05:18Z",
+  "at": "2026-12-10T14:05:21Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 55,
+    "score": 45,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.6006,
+    "price": 0.60072,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1933,8 +1933,7 @@
       "tf": "4H",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": true,
-      "why": "PSP 0.59787 was rejected"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1970,9 +1969,9 @@
     "side": "sell",
     "score": 25,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 0.93291,
+    "price": 0.9323,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2069,7 +2068,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bearish engulfing (1 bodies)"
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
@@ -2111,7 +2110,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00702,
+    "price": 2.00671,
     "trend": {
      "W": "bear",
      "D": "bull",
