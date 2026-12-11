@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:05:19Z",
+ "updated": "2026-12-11T10:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-11T09:05:19Z"
+  "checked_at": "2026-12-11T10:05:19Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-11T09:05:19Z",
+  "at": "2026-12-11T10:05:19Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
     "score": 45,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 0.59734,
+    "price": 0.59692,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1967,11 +1967,11 @@
    "EURCHF sell": {
     "pair": "EURCHF",
     "side": "sell",
-    "score": 15,
+    "score": 25,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92823,
+    "price": 0.92802,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2067,7 +2067,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (1 bodies)"
      },
      {
       "tf": "4H",
@@ -2105,11 +2106,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 55,
+    "score": 65,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00721,
+    "price": 2.0075,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2207,7 +2208,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "evening star"
      },
      {
       "tf": "4H",
@@ -2240,7 +2242,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bearish engulfing"
+      "why": "4H evening star"
      }
     ]
    }
