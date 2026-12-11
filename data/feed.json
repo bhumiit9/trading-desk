@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:32:23Z",
+ "updated": "2026-12-11T04:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,24 +1817,24 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-10T19:32:23Z"
+  "checked_at": "2026-12-11T04:05:17Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-10T19:32:23Z",
+  "at": "2026-12-11T04:05:17Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 45,
+    "score": 25,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.60043,
+    "price": 0.60028,
     "trend": {
      "W": "bull",
      "D": "bull",
-     "4H": "bear"
+     "4H": "bull"
     },
     "boxes": [
      {
@@ -1914,8 +1914,7 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": true,
-      "why": "Bearish structure"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1927,7 +1926,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (2 bodies)"
      },
      {
       "tf": "4H",
@@ -1952,26 +1952,24 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": true,
-      "why": "2H body closed below 0.59911"
+      "ok": false
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "2H bearish engulfing"
+      "ok": false
      }
     ]
    },
    "EURCHF sell": {
     "pair": "EURCHF",
     "side": "sell",
-    "score": 25,
+    "score": 15,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.93198,
+    "price": 0.93152,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2067,8 +2065,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "shooting star/pin bar"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2106,11 +2103,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 75,
-    "grade": "D+",
+    "score": 45,
+    "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.00978,
+    "price": 2.01338,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2177,8 +2174,7 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "evening star"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2209,8 +2205,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "shooting star/pin bar"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2236,14 +2231,13 @@
       "name": "Shift of structure",
       "pts": 10,
       "ok": true,
-      "why": "2H body closed below 1.9965"
+      "why": "2H body closed below 1.9964"
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "1H bearish engulfing"
+      "ok": false
      }
     ]
    }
