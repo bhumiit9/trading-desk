@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:05:19Z",
+ "updated": "2026-12-11T20:45:04Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,11 +1817,11 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-11T15:05:19Z"
+  "checked_at": "2026-12-11T20:45:04Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-11T15:05:19Z",
+  "at": "2026-12-11T20:45:04Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
@@ -1830,7 +1830,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59929,
+    "price": 0.60008,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1970,7 +1970,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92997,
+    "price": 0.93045,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2109,7 +2109,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00792,
+    "price": 2.00319,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2202,7 +2202,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (2.0066) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (2.0064) and closed on the trade side"
      },
      {
       "tf": "4H",
