@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:05:18Z",
+ "updated": "2026-12-11T14:05:22Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1817,20 +1817,20 @@
  "watch": {
   "week_of": "2026-12-07",
   "pairs": {},
-  "checked_at": "2026-12-11T13:05:18Z"
+  "checked_at": "2026-12-11T14:05:22Z"
  },
  "conf": {
   "week_of": "2026-12-07",
-  "at": "2026-12-11T13:05:18Z",
+  "at": "2026-12-11T14:05:22Z",
   "items": {
    "CADCHF sell": {
     "pair": "CADCHF",
     "side": "sell",
-    "score": 45,
+    "score": 35,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.59896,
+    "price": 0.59951,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1926,8 +1926,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bearish engulfing (2 bodies)"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1971,7 +1970,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92988,
+    "price": 0.93001,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2106,11 +2105,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 65,
-    "grade": "below D+",
+    "score": 70,
+    "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00657,
+    "price": 2.00588,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2202,7 +2201,8 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (2.0066) and closed on the trade side"
      },
      {
       "tf": "4H",
