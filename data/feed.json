@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:45:04Z",
+ "updated": "2026-12-13T09:22:33Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1820,288 +1820,9 @@
   "checked_at": "2026-12-11T20:45:04Z"
  },
  "conf": {
-  "week_of": "2026-12-07",
-  "at": "2026-12-11T20:45:04Z",
+  "week_of": "2026-12-14",
+  "at": "2026-12-13T09:22:33Z",
   "items": {
-   "CADCHF sell": {
-    "pair": "CADCHF",
-    "side": "sell",
-    "score": 35,
-    "grade": "below D+",
-    "where": "in",
-    "dist_pips": 0,
-    "price": 0.60008,
-    "trend": {
-     "W": "bull",
-     "D": "bull",
-     "4H": "bull"
-    },
-    "boxes": [
-     {
-      "tf": "W",
-      "name": "In favor",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "At or rejected the AOI",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "Touching the 50 EMA",
-      "pts": 5,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "Candle rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "PSP rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "Pattern",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "In favor",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "At or rejected the AOI",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "Touching the 50 EMA",
-      "pts": 5,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "Candle rejection",
-      "pts": 10,
-      "ok": true,
-      "why": "bearish engulfing (3 bodies)"
-     },
-     {
-      "tf": "D",
-      "name": "PSP rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "Pattern",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "In favor",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "Touching the 50 EMA",
-      "pts": 5,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "Candle rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "PSP rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "Pattern",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "Entry",
-      "name": "Round number level",
-      "pts": 5,
-      "ok": true,
-      "why": "Round number 0.6 inside the AOI was rejected"
-     },
-     {
-      "tf": "Entry",
-      "name": "Shift of structure",
-      "pts": 10,
-      "ok": true,
-      "why": "1H body closed below 0.59934"
-     },
-     {
-      "tf": "Entry",
-      "name": "Engulfing or morning/evening star",
-      "pts": 10,
-      "ok": true,
-      "why": "4H bearish engulfing"
-     }
-    ]
-   },
-   "EURCHF sell": {
-    "pair": "EURCHF",
-    "side": "sell",
-    "score": 25,
-    "grade": "below D+",
-    "where": "reached",
-    "dist_pips": 0,
-    "price": 0.93045,
-    "trend": {
-     "W": "bear",
-     "D": "bull",
-     "4H": "bull"
-    },
-    "boxes": [
-     {
-      "tf": "W",
-      "name": "In favor",
-      "pts": 10,
-      "ok": true,
-      "why": "Bearish structure"
-     },
-     {
-      "tf": "W",
-      "name": "At or rejected the AOI",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "Touching the 50 EMA",
-      "pts": 5,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "Candle rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "PSP rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "W",
-      "name": "Pattern",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "In favor",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "At or rejected the AOI",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "Touching the 50 EMA",
-      "pts": 5,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "Candle rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "PSP rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "D",
-      "name": "Pattern",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "In favor",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "Touching the 50 EMA",
-      "pts": 5,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "Candle rejection",
-      "pts": 10,
-      "ok": true,
-      "why": "bearish engulfing (1 bodies)"
-     },
-     {
-      "tf": "4H",
-      "name": "PSP rejection",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "4H",
-      "name": "Pattern",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "Entry",
-      "name": "Round number level",
-      "pts": 5,
-      "ok": true,
-      "why": "Round number 0.93 inside the AOI was rejected"
-     },
-     {
-      "tf": "Entry",
-      "name": "Shift of structure",
-      "pts": 10,
-      "ok": false
-     },
-     {
-      "tf": "Entry",
-      "name": "Engulfing or morning/evening star",
-      "pts": 10,
-      "ok": false
-     }
-    ]
-   },
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
@@ -2243,6 +1964,428 @@
       "pts": 10,
       "ok": true,
       "why": "4H evening star"
+     }
+    ]
+   },
+   "NZDCHF sell": {
+    "pair": "NZDCHF",
+    "side": "sell",
+    "score": 65,
+    "grade": "below D+",
+    "where": "in",
+    "dist_pips": 0,
+    "price": 0.46449,
+    "trend": {
+     "W": "bear",
+     "D": "bear",
+     "4H": "bull"
+    },
+    "boxes": [
+     {
+      "tf": "W",
+      "name": "In favor",
+      "pts": 10,
+      "ok": true,
+      "why": "Bearish structure"
+     },
+     {
+      "tf": "W",
+      "name": "At or rejected the AOI",
+      "pts": 10,
+      "ok": true,
+      "why": "Price is in the AOI 0.46450-0.46770"
+     },
+     {
+      "tf": "W",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "In favor",
+      "pts": 10,
+      "ok": true,
+      "why": "Bearish structure"
+     },
+     {
+      "tf": "D",
+      "name": "At or rejected the AOI",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": true,
+      "why": "shooting star/pin bar"
+     },
+     {
+      "tf": "D",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "In favor",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "Entry",
+      "name": "Round number level",
+      "pts": 5,
+      "ok": true,
+      "why": "Round number 0.465 inside the AOI was rejected"
+     },
+     {
+      "tf": "Entry",
+      "name": "Shift of structure",
+      "pts": 10,
+      "ok": true,
+      "why": "1H body closed below 0.46309"
+     },
+     {
+      "tf": "Entry",
+      "name": "Engulfing or morning/evening star",
+      "pts": 10,
+      "ok": true,
+      "why": "4H bearish engulfing"
+     }
+    ]
+   },
+   "EURCHF buy": {
+    "pair": "EURCHF",
+    "side": "buy",
+    "score": 70,
+    "grade": "D+",
+    "where": "reached",
+    "dist_pips": 0,
+    "price": 0.93045,
+    "trend": {
+     "W": "bear",
+     "D": "bull",
+     "4H": "bull"
+    },
+    "boxes": [
+     {
+      "tf": "W",
+      "name": "In favor",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "At or rejected the AOI",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": true,
+      "why": "bullish engulfing (1 bodies)"
+     },
+     {
+      "tf": "W",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "In favor",
+      "pts": 10,
+      "ok": true,
+      "why": "Bullish structure"
+     },
+     {
+      "tf": "D",
+      "name": "At or rejected the AOI",
+      "pts": 10,
+      "ok": true,
+      "why": "Today or yesterday's candle reached the AOI 0.92240-0.92620"
+     },
+     {
+      "tf": "D",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": true,
+      "why": "PSP 0.926 inside the AOI was rejected"
+     },
+     {
+      "tf": "D",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "In favor",
+      "pts": 10,
+      "ok": true,
+      "why": "Bullish structure"
+     },
+     {
+      "tf": "4H",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "Entry",
+      "name": "Round number level",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "Entry",
+      "name": "Shift of structure",
+      "pts": 10,
+      "ok": true,
+      "why": "2H body closed above 0.92964"
+     },
+     {
+      "tf": "Entry",
+      "name": "Engulfing or morning/evening star",
+      "pts": 10,
+      "ok": true,
+      "why": "1H bullish engulfing"
+     }
+    ]
+   },
+   "GBPAUD sell": {
+    "pair": "GBPAUD",
+    "side": "sell",
+    "score": 0,
+    "grade": "below D+",
+    "where": "away",
+    "dist_pips": 246,
+    "price": 1.97983,
+    "trend": {
+     "W": "bull",
+     "D": "bull",
+     "4H": "bull"
+    },
+    "boxes": [
+     {
+      "tf": "W",
+      "name": "In favor",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "At or rejected the AOI",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "W",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "In favor",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "At or rejected the AOI",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "D",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "In favor",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Touching the 50 EMA",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Candle rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "PSP rejection",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "4H",
+      "name": "Pattern",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "Entry",
+      "name": "Round number level",
+      "pts": 5,
+      "ok": false
+     },
+     {
+      "tf": "Entry",
+      "name": "Shift of structure",
+      "pts": 10,
+      "ok": false
+     },
+     {
+      "tf": "Entry",
+      "name": "Engulfing or morning/evening star",
+      "pts": 10,
+      "ok": false
      }
     ]
    }

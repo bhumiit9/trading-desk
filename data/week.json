@@ -1,38 +1,9 @@
 {
- "week_of": "2026-12-07",
- "label": "Week of 7 Dec",
- "updated": "2026-12-06T08:22:00Z",
+ "week_of": "2026-12-14",
+ "label": "Week of 14 Dec",
+ "updated": "2026-12-13T09:22:33Z",
  "yours": [],
  "claude": [
-  {
-   "pair": "CADCHF",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 0.5975,
-     "hi": 0.6005,
-     "tf": "W"
-    }
-   ],
-   "note": "W: 2022-25 downtrend, 2025-26 base, breakout week into 2025 W bodies (sell AOI). D: 8 bull days, no D structure above. Wait W/D rejection + 4H/1H shift. Target: D 0.5868-0.5890 (old range top)"
-  },
-  {
-   "pair": "EURCHF",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 0.9235,
-     "hi": 0.9265,
-     "tf": "D"
-    },
-    {
-     "lo": 0.933,
-     "hi": 0.9355,
-     "tf": "D"
-    }
-   ],
-   "note": "W messy range 0.90-0.95. D: drop from 0.948 Oct, Oct-Nov range, bounce into D sell AOI 0.9235-0.9265; next D sell AOI 0.9330-0.9355. Wait rejection + shift. Target: D 0.9145-0.9170"
-  },
   {
    "pair": "EURNZD",
    "side": "sell",
@@ -43,7 +14,48 @@
      "tf": "W"
     }
    ],
-   "note": "W range 1.95-2.03 since 2025. W+D sell AOI 2.0090-2.0150 (Jun, Sep-Oct, Nov D tops). Wait rejection + shift. Target: range floor D 1.9575-1.9625"
+   "note": "Weekly range top; last week's candle rejected it. Daily is choppy, so wait for a 4H/1H shift lower"
+  },
+  {
+   "pair": "NZDCHF",
+   "side": "sell",
+   "aois": [
+    {
+     "lo": 0.4645,
+     "hi": 0.4677,
+     "tf": "W"
+    }
+   ],
+   "note": "Weekly downtrend, price back at the old weekly structure; wait for the daily push up to stall and shift lower"
+  },
+  {
+   "pair": "EURCHF",
+   "side": "buy",
+   "aois": [
+    {
+     "lo": 0.9224,
+     "hi": 0.9262,
+     "tf": "W"
+    },
+    {
+     "lo": 0.9257,
+     "hi": 0.9262,
+     "tf": "D"
+    }
+   ],
+   "note": "Weekly and daily now bullish after breaking last week's sell zone; buy a pullback into old resistance turned support"
+  },
+  {
+   "pair": "GBPAUD",
+   "side": "sell",
+   "aois": [
+    {
+     "lo": 2.0044,
+     "hi": 2.01,
+     "tf": "W"
+    }
+   ],
+   "note": "Weekly downtrend retracing; alert only, needs the daily to turn down at the zone"
   }
  ],
  "final": []
