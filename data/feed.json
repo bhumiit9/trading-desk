@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:28:58Z",
+ "updated": "2026-12-14T04:06:22Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1548,6 +1548,26 @@
  ],
  "alerts": [
   {
+   "at": "2026-12-14T04:06:22Z",
+   "pair": "",
+   "text": "Final list: EURNZD sell 1H shift seen at the AOI; AUDCHF buy 37 pips from its AOI; EURAUD sell at its AOI."
+  },
+  {
+   "at": "2026-12-14T04:06:22Z",
+   "pair": "EURAUD",
+   "text": "EURAUD sell: price reached your AOI 1.65138-1.65681 (now 1.65600). Next on the checklist: a 1H shift of structure at the AOI, then a closed entry candle."
+  },
+  {
+   "at": "2026-12-14T04:06:22Z",
+   "pair": "EURNZD",
+   "text": "EURNZD sell: price reached your AOI 2.00698-2.01000 (now 2.00657). The 1H shift from Wed 07:30 IST is still in effect; next is a closed entry candle."
+  },
+  {
+   "at": "2026-12-14T04:06:22Z",
+   "pair": "EURNZD",
+   "text": "EURNZD sell: 1H shift of structure at your AOI 2.01510-2.01947: a body closed below 1.99653 at Wed 07:30 IST. Waiting for a closed entry candle."
+  },
+  {
    "at": "2026-11-27T04:05:18Z",
    "pair": "",
    "text": "Final list: AUDCHF buy 23 pips from its AOI; CADCHF sell 14 pips from its AOI."
@@ -1813,15 +1833,69 @@
    "text": "Price 1.33436 is inside your AOI 1.33179-1.33563. Not on the plan: structure is unclear."
   }
  ],
- "morning_sent": "2026-11-27",
+ "morning_sent": "2026-12-14",
  "watch": {
-  "week_of": "2026-12-07",
-  "pairs": {},
-  "checked_at": "2026-12-11T20:45:04Z"
+  "week_of": "2026-12-14",
+  "pairs": {
+   "EURNZD": {
+    "key": "[\"sell\", [{\"hi\": 2.01, \"lo\": 2.00698, \"tf\": \"D\"}, {\"hi\": 2.01947, \"lo\": 2.0151, \"tf\": \"W\"}]]",
+    "sent": [
+     "shift:1796778000",
+     "arrive:2026-12-14"
+    ],
+    "inside": true,
+    "side": "sell",
+    "status": "shift",
+    "price": 2.00657,
+    "price_at": "2026-12-14T04:06:22Z",
+    "checked_at": "2026-12-14T04:06:22Z",
+    "trend_1h": "bear",
+    "dist_pips": 4,
+    "arrived_at": "2026-12-13T23:00:00Z",
+    "shift": {
+     "at": "2026-12-09T02:00:00Z",
+     "level": 1.99653
+    },
+    "entry": null
+   },
+   "AUDCHF": {
+    "key": "[\"buy\", [{\"hi\": 0.55862, \"lo\": 0.55753, \"tf\": \"W\"}]]",
+    "sent": [],
+    "inside": false,
+    "side": "buy",
+    "status": "watching",
+    "price": 0.56234,
+    "price_at": "2026-12-14T04:06:22Z",
+    "checked_at": "2026-12-14T04:06:22Z",
+    "trend_1h": "bull",
+    "dist_pips": 37,
+    "arrived_at": null,
+    "shift": null,
+    "entry": null
+   },
+   "EURAUD": {
+    "key": "[\"sell\", [{\"hi\": 1.65681, \"lo\": 1.65138, \"tf\": \"W\"}]]",
+    "sent": [
+     "arrive:2026-12-14"
+    ],
+    "inside": true,
+    "side": "sell",
+    "status": "at_aoi",
+    "price": 1.656,
+    "price_at": "2026-12-14T04:06:22Z",
+    "checked_at": "2026-12-14T04:06:22Z",
+    "trend_1h": "bull",
+    "dist_pips": 0,
+    "arrived_at": "2026-12-13T22:00:00Z",
+    "shift": null,
+    "entry": null
+   }
+  },
+  "checked_at": "2026-12-14T04:06:22Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-13T09:28:58Z",
+  "at": "2026-12-14T04:06:22Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1830,7 +1904,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00319,
+    "price": 2.00657,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -1897,7 +1971,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bearish engulfing (2 bodies)"
      },
      {
       "tf": "D",
@@ -1923,14 +1998,13 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (2.0064) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (2.0063) and closed on the trade side"
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "evening star"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -1956,7 +2030,7 @@
       "name": "Shift of structure",
       "pts": 10,
       "ok": true,
-      "why": "2H body closed below 1.9964"
+      "why": "2H body closed below 1.9965"
      },
      {
       "tf": "Entry",
@@ -1970,11 +2044,11 @@
    "AUDCHF buy": {
     "pair": "AUDCHF",
     "side": "buy",
-    "score": 25,
+    "score": 40,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.56288,
+    "price": 0.56234,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1997,7 +2071,8 @@
       "tf": "W",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (0.56185) and closed on the trade side"
      },
      {
       "tf": "W",
@@ -2039,7 +2114,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "hammer/pin bar"
      },
      {
       "tf": "D",
@@ -2064,7 +2140,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (0.56172) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (0.56179) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2109,11 +2185,11 @@
    "EURAUD sell": {
     "pair": "EURAUD",
     "side": "sell",
-    "score": 5,
+    "score": 15,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.65321,
+    "price": 1.656,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2178,7 +2254,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "D",
