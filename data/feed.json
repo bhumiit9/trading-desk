@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:05:21Z",
+ "updated": "2026-12-14T10:05:24Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1846,11 +1846,11 @@
     "inside": false,
     "side": "sell",
     "status": "shift",
-    "price": 2.00351,
-    "price_at": "2026-12-14T09:05:21Z",
-    "checked_at": "2026-12-14T09:05:21Z",
+    "price": 2.00528,
+    "price_at": "2026-12-14T10:05:24Z",
+    "checked_at": "2026-12-14T10:05:24Z",
     "trend_1h": "bear",
-    "dist_pips": 35,
+    "dist_pips": 17,
     "arrived_at": "2026-12-13T23:00:00Z",
     "shift": {
      "at": "2026-12-09T02:00:00Z",
@@ -1864,11 +1864,11 @@
     "inside": false,
     "side": "buy",
     "status": "watching",
-    "price": 0.56186,
-    "price_at": "2026-12-14T09:05:21Z",
-    "checked_at": "2026-12-14T09:05:21Z",
+    "price": 0.56214,
+    "price_at": "2026-12-14T10:05:24Z",
+    "checked_at": "2026-12-14T10:05:24Z",
     "trend_1h": "bull",
-    "dist_pips": 32,
+    "dist_pips": 35,
     "arrived_at": null,
     "shift": null,
     "entry": null
@@ -1881,9 +1881,9 @@
     "inside": true,
     "side": "sell",
     "status": "at_aoi",
-    "price": 1.65608,
-    "price_at": "2026-12-14T09:05:21Z",
-    "checked_at": "2026-12-14T09:05:21Z",
+    "price": 1.65598,
+    "price_at": "2026-12-14T10:05:24Z",
+    "checked_at": "2026-12-14T10:05:24Z",
     "trend_1h": "bull",
     "dist_pips": 0,
     "arrived_at": "2026-12-13T22:00:00Z",
@@ -1891,11 +1891,11 @@
     "entry": null
    }
   },
-  "checked_at": "2026-12-14T09:05:21Z"
+  "checked_at": "2026-12-14T10:05:24Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-14T09:05:21Z",
+  "at": "2026-12-14T10:05:24Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1904,7 +1904,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00351,
+    "price": 2.00528,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -1998,7 +1998,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (2.0063) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (2.0062) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2037,7 +2037,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "4H evening star"
+      "why": "2H bearish engulfing"
      }
     ]
    },
@@ -2048,7 +2048,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.56186,
+    "price": 0.56214,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2140,7 +2140,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (0.56183) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (0.56184) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2189,7 +2189,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.65608,
+    "price": 1.65598,
     "trend": {
      "W": "bull",
      "D": "bull",
