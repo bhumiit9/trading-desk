@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:05:24Z",
+ "updated": "2026-12-16T10:05:22Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1884,11 +1884,11 @@
     "inside": true,
     "side": "sell",
     "status": "entry",
-    "price": 2.00993,
-    "price_at": "2026-12-16T09:05:24Z",
-    "checked_at": "2026-12-16T09:05:24Z",
+    "price": 2.00809,
+    "price_at": "2026-12-16T10:05:22Z",
+    "checked_at": "2026-12-16T10:05:22Z",
     "trend_1h": "bear",
-    "dist_pips": 0,
+    "dist_pips": 9,
     "arrived_at": "2026-12-14T17:00:00Z",
     "shift": {
      "at": "2026-12-09T02:00:00Z",
@@ -1911,8 +1911,8 @@
     "side": "sell",
     "status": "entry",
     "price": 0.4651,
-    "price_at": "2026-12-16T09:05:24Z",
-    "checked_at": "2026-12-16T09:05:24Z",
+    "price_at": "2026-12-16T10:05:22Z",
+    "checked_at": "2026-12-16T10:05:22Z",
     "trend_1h": "bear",
     "dist_pips": 0,
     "arrived_at": "2026-12-13T23:00:00Z",
@@ -1931,11 +1931,11 @@
     "inside": false,
     "side": "buy",
     "status": "watching",
-    "price": 0.93514,
-    "price_at": "2026-12-16T09:05:24Z",
-    "checked_at": "2026-12-16T09:05:24Z",
-    "trend_1h": "bull",
-    "dist_pips": 89,
+    "price": 0.93355,
+    "price_at": "2026-12-16T10:05:22Z",
+    "checked_at": "2026-12-16T10:05:22Z",
+    "trend_1h": "bear",
+    "dist_pips": 73,
     "arrived_at": null,
     "shift": null,
     "entry": null
@@ -1946,30 +1946,30 @@
     "inside": false,
     "side": "sell",
     "status": "watching",
-    "price": 1.99551,
-    "price_at": "2026-12-16T09:05:24Z",
-    "checked_at": "2026-12-16T09:05:24Z",
+    "price": 1.99495,
+    "price_at": "2026-12-16T10:05:22Z",
+    "checked_at": "2026-12-16T10:05:22Z",
     "trend_1h": "bull",
-    "dist_pips": 89,
+    "dist_pips": 94,
     "arrived_at": null,
     "shift": null,
     "entry": null
    }
   },
-  "checked_at": "2026-12-16T09:05:24Z"
+  "checked_at": "2026-12-16T10:05:22Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-16T09:05:24Z",
+  "at": "2026-12-16T10:05:22Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 55,
+    "score": 65,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 2.00993,
+    "price": 2.00809,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -1988,7 +1988,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 2.00900-2.01500"
+      "why": "This or last week's candle reached the AOI 2.00900-2.01500"
      },
      {
       "tf": "W",
@@ -2067,7 +2067,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "shooting star/pin bar"
      },
      {
       "tf": "4H",
@@ -2100,7 +2101,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H evening star"
+      "why": "2H bearish engulfing"
      }
     ]
    },
@@ -2255,7 +2256,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.93514,
+    "price": 0.93355,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2396,8 +2397,8 @@
     "score": 0,
     "grade": "below D+",
     "where": "away",
-    "dist_pips": 89,
-    "price": 1.99551,
+    "dist_pips": 94,
+    "price": 1.99495,
     "trend": {
      "W": "bull",
      "D": "bull",
