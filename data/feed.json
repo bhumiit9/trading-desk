@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:05:21Z",
+ "updated": "2026-12-16T09:05:24Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1884,9 +1884,9 @@
     "inside": true,
     "side": "sell",
     "status": "entry",
-    "price": 2.01149,
-    "price_at": "2026-12-16T08:05:21Z",
-    "checked_at": "2026-12-16T08:05:21Z",
+    "price": 2.00993,
+    "price_at": "2026-12-16T09:05:24Z",
+    "checked_at": "2026-12-16T09:05:24Z",
     "trend_1h": "bear",
     "dist_pips": 0,
     "arrived_at": "2026-12-14T17:00:00Z",
@@ -1910,9 +1910,9 @@
     "inside": true,
     "side": "sell",
     "status": "entry",
-    "price": 0.46487,
-    "price_at": "2026-12-16T08:05:21Z",
-    "checked_at": "2026-12-16T08:05:21Z",
+    "price": 0.4651,
+    "price_at": "2026-12-16T09:05:24Z",
+    "checked_at": "2026-12-16T09:05:24Z",
     "trend_1h": "bear",
     "dist_pips": 0,
     "arrived_at": "2026-12-13T23:00:00Z",
@@ -1931,11 +1931,11 @@
     "inside": false,
     "side": "buy",
     "status": "watching",
-    "price": 0.93522,
-    "price_at": "2026-12-16T08:05:21Z",
-    "checked_at": "2026-12-16T08:05:21Z",
+    "price": 0.93514,
+    "price_at": "2026-12-16T09:05:24Z",
+    "checked_at": "2026-12-16T09:05:24Z",
     "trend_1h": "bull",
-    "dist_pips": 90,
+    "dist_pips": 89,
     "arrived_at": null,
     "shift": null,
     "entry": null
@@ -1946,21 +1946,21 @@
     "inside": false,
     "side": "sell",
     "status": "watching",
-    "price": 1.9941,
-    "price_at": "2026-12-16T08:05:21Z",
-    "checked_at": "2026-12-16T08:05:21Z",
+    "price": 1.99551,
+    "price_at": "2026-12-16T09:05:24Z",
+    "checked_at": "2026-12-16T09:05:24Z",
     "trend_1h": "bull",
-    "dist_pips": 103,
+    "dist_pips": 89,
     "arrived_at": null,
     "shift": null,
     "entry": null
    }
   },
-  "checked_at": "2026-12-16T08:05:21Z"
+  "checked_at": "2026-12-16T09:05:24Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-16T08:05:21Z",
+  "at": "2026-12-16T09:05:24Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1969,7 +1969,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 2.01149,
+    "price": 2.00993,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2111,7 +2111,7 @@
     "grade": "D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.46487,
+    "price": 0.4651,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2255,7 +2255,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.93522,
+    "price": 0.93514,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2396,8 +2396,8 @@
     "score": 0,
     "grade": "below D+",
     "where": "away",
-    "dist_pips": 103,
-    "price": 1.9941,
+    "dist_pips": 89,
+    "price": 1.99551,
     "trend": {
      "W": "bull",
      "D": "bull",
