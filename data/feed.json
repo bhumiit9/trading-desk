@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:05:22Z",
+ "updated": "2026-12-18T06:05:20Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1900,11 +1900,11 @@
     "inside": false,
     "side": "sell",
     "status": "entry",
-    "price": 2.0036,
-    "price_at": "2026-12-18T05:05:22Z",
-    "checked_at": "2026-12-18T05:05:22Z",
+    "price": 2.00317,
+    "price_at": "2026-12-18T06:05:20Z",
+    "checked_at": "2026-12-18T06:05:20Z",
     "trend_1h": "bear",
-    "dist_pips": 54,
+    "dist_pips": 58,
     "arrived_at": "2026-12-14T17:00:00Z",
     "shift": {
      "at": "2026-12-09T02:00:00Z",
@@ -1926,11 +1926,11 @@
     "inside": true,
     "side": "sell",
     "status": "entry",
-    "price": 0.46419,
-    "price_at": "2026-12-18T05:05:22Z",
-    "checked_at": "2026-12-18T05:05:22Z",
+    "price": 0.46406,
+    "price_at": "2026-12-18T06:05:20Z",
+    "checked_at": "2026-12-18T06:05:20Z",
     "trend_1h": "bear",
-    "dist_pips": 3,
+    "dist_pips": 4,
     "arrived_at": "2026-12-13T23:00:00Z",
     "shift": {
      "at": "2026-12-10T08:00:00Z",
@@ -1947,11 +1947,11 @@
     "inside": false,
     "side": "buy",
     "status": "watching",
-    "price": 0.92978,
-    "price_at": "2026-12-18T05:05:22Z",
-    "checked_at": "2026-12-18T05:05:22Z",
+    "price": 0.92962,
+    "price_at": "2026-12-18T06:05:20Z",
+    "checked_at": "2026-12-18T06:05:20Z",
     "trend_1h": "bear",
-    "dist_pips": 36,
+    "dist_pips": 34,
     "arrived_at": null,
     "shift": null,
     "entry": null
@@ -1962,30 +1962,30 @@
     "inside": false,
     "side": "sell",
     "status": "watching",
-    "price": 1.97875,
-    "price_at": "2026-12-18T05:05:22Z",
-    "checked_at": "2026-12-18T05:05:22Z",
+    "price": 1.9789,
+    "price_at": "2026-12-18T06:05:20Z",
+    "checked_at": "2026-12-18T06:05:20Z",
     "trend_1h": "bear",
-    "dist_pips": 256,
+    "dist_pips": 255,
     "arrived_at": null,
     "shift": null,
     "entry": null
    }
   },
-  "checked_at": "2026-12-18T05:05:22Z"
+  "checked_at": "2026-12-18T06:05:20Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-18T05:05:22Z",
+  "at": "2026-12-18T06:05:20Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 60,
+    "score": 55,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.0036,
+    "price": 2.00317,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2077,8 +2077,7 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (2.0069) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2128,7 +2127,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.46419,
+    "price": 0.46406,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2266,11 +2265,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 40,
+    "score": 35,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92978,
+    "price": 0.92962,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2363,8 +2362,7 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (0.92977) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2407,11 +2405,11 @@
    "GBPAUD sell": {
     "pair": "GBPAUD",
     "side": "sell",
-    "score": 15,
+    "score": 10,
     "grade": "below D+",
     "where": "away",
-    "dist_pips": 256,
-    "price": 1.97875,
+    "dist_pips": 255,
+    "price": 1.9789,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2501,8 +2499,7 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.985) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "4H",
