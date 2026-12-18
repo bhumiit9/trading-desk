@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:05:23Z",
+ "updated": "2026-12-18T05:05:22Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1900,11 +1900,11 @@
     "inside": false,
     "side": "sell",
     "status": "entry",
-    "price": 2.00424,
-    "price_at": "2026-12-18T04:05:23Z",
-    "checked_at": "2026-12-18T04:05:23Z",
+    "price": 2.0036,
+    "price_at": "2026-12-18T05:05:22Z",
+    "checked_at": "2026-12-18T05:05:22Z",
     "trend_1h": "bear",
-    "dist_pips": 48,
+    "dist_pips": 54,
     "arrived_at": "2026-12-14T17:00:00Z",
     "shift": {
      "at": "2026-12-09T02:00:00Z",
@@ -1926,11 +1926,11 @@
     "inside": true,
     "side": "sell",
     "status": "entry",
-    "price": 0.46402,
-    "price_at": "2026-12-18T04:05:23Z",
-    "checked_at": "2026-12-18T04:05:23Z",
+    "price": 0.46419,
+    "price_at": "2026-12-18T05:05:22Z",
+    "checked_at": "2026-12-18T05:05:22Z",
     "trend_1h": "bear",
-    "dist_pips": 5,
+    "dist_pips": 3,
     "arrived_at": "2026-12-13T23:00:00Z",
     "shift": {
      "at": "2026-12-10T08:00:00Z",
@@ -1947,11 +1947,11 @@
     "inside": false,
     "side": "buy",
     "status": "watching",
-    "price": 0.92999,
-    "price_at": "2026-12-18T04:05:23Z",
-    "checked_at": "2026-12-18T04:05:23Z",
+    "price": 0.92978,
+    "price_at": "2026-12-18T05:05:22Z",
+    "checked_at": "2026-12-18T05:05:22Z",
     "trend_1h": "bear",
-    "dist_pips": 38,
+    "dist_pips": 36,
     "arrived_at": null,
     "shift": null,
     "entry": null
@@ -1962,21 +1962,21 @@
     "inside": false,
     "side": "sell",
     "status": "watching",
-    "price": 1.97931,
-    "price_at": "2026-12-18T04:05:23Z",
-    "checked_at": "2026-12-18T04:05:23Z",
+    "price": 1.97875,
+    "price_at": "2026-12-18T05:05:22Z",
+    "checked_at": "2026-12-18T05:05:22Z",
     "trend_1h": "bear",
-    "dist_pips": 251,
+    "dist_pips": 256,
     "arrived_at": null,
     "shift": null,
     "entry": null
    }
   },
-  "checked_at": "2026-12-18T04:05:23Z"
+  "checked_at": "2026-12-18T05:05:22Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-18T04:05:23Z",
+  "at": "2026-12-18T05:05:22Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
@@ -1985,7 +1985,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 2.00424,
+    "price": 2.0036,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2128,7 +2128,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.46402,
+    "price": 0.46419,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2270,7 +2270,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92999,
+    "price": 0.92978,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2410,8 +2410,8 @@
     "score": 15,
     "grade": "below D+",
     "where": "away",
-    "dist_pips": 251,
-    "price": 1.97931,
+    "dist_pips": 256,
+    "price": 1.97875,
     "trend": {
      "W": "bull",
      "D": "bull",
