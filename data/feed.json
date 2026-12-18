@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:31:08Z",
+ "updated": "2026-12-18T20:48:16Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1548,6 +1548,11 @@
  ],
  "alerts": [
   {
+   "at": "2026-12-18T20:48:16Z",
+   "pair": "EURNZD",
+   "text": "EURNZD sell: 1H shift of structure at your AOI 2.00900-2.01500: a body closed below 2.00454 at Wed 06:30 IST. Waiting for a closed entry candle."
+  },
+  {
    "at": "2026-12-18T09:05:21Z",
    "pair": "NZDCHF",
    "text": "NZDCHF sell: price reached your AOI 0.46450-0.46770 (now 0.46449). A 1H evening star already closed there at Mon 13:30 IST. The entry window is closed now (it runs about 11 PM to 11 AM New York, Sunday night to Thursday night)."
@@ -1900,20 +1905,21 @@
      "shift:1796778000",
      "arrive:2026-12-15",
      "arrive:2026-12-16",
-     "arrive:2026-12-17"
+     "arrive:2026-12-17",
+     "shift:1796774400"
     ],
     "inside": false,
     "side": "sell",
     "status": "entry",
-    "price": 1.99395,
-    "price_at": "2026-12-18T16:31:08Z",
-    "checked_at": "2026-12-18T16:31:08Z",
+    "price": 1.99276,
+    "price_at": "2026-12-18T20:48:16Z",
+    "checked_at": "2026-12-18T20:48:16Z",
     "trend_1h": "bear",
-    "dist_pips": 151,
+    "dist_pips": 162,
     "arrived_at": "2026-12-14T17:00:00Z",
     "shift": {
-     "at": "2026-12-09T02:00:00Z",
-     "level": 1.99653
+     "at": "2026-12-09T01:00:00Z",
+     "level": 2.00454
     },
     "entry": {
      "at": "2026-12-14T05:00:00Z",
@@ -1932,9 +1938,9 @@
     "inside": true,
     "side": "sell",
     "status": "entry",
-    "price": 0.46572,
-    "price_at": "2026-12-18T16:31:08Z",
-    "checked_at": "2026-12-18T16:31:08Z",
+    "price": 0.46548,
+    "price_at": "2026-12-18T20:48:16Z",
+    "checked_at": "2026-12-18T20:48:16Z",
     "trend_1h": "bear",
     "dist_pips": 0,
     "arrived_at": "2026-12-13T23:00:00Z",
@@ -1953,11 +1959,11 @@
     "inside": false,
     "side": "buy",
     "status": "watching",
-    "price": 0.92844,
-    "price_at": "2026-12-18T16:31:08Z",
-    "checked_at": "2026-12-18T16:31:08Z",
+    "price": 0.92757,
+    "price_at": "2026-12-18T20:48:16Z",
+    "checked_at": "2026-12-18T20:48:16Z",
     "trend_1h": "bear",
-    "dist_pips": 22,
+    "dist_pips": 14,
     "arrived_at": null,
     "shift": null,
     "entry": null
@@ -1968,34 +1974,34 @@
     "inside": false,
     "side": "sell",
     "status": "watching",
-    "price": 1.97484,
-    "price_at": "2026-12-18T16:31:08Z",
-    "checked_at": "2026-12-18T16:31:08Z",
+    "price": 1.97593,
+    "price_at": "2026-12-18T20:48:16Z",
+    "checked_at": "2026-12-18T20:48:16Z",
     "trend_1h": "bear",
-    "dist_pips": 296,
+    "dist_pips": 285,
     "arrived_at": null,
     "shift": null,
     "entry": null
    }
   },
-  "checked_at": "2026-12-18T16:31:08Z"
+  "checked_at": "2026-12-18T20:48:16Z"
  },
  "conf": {
   "week_of": "2026-12-14",
-  "at": "2026-12-18T16:31:08Z",
+  "at": "2026-12-18T20:48:16Z",
   "items": {
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 55,
+    "score": 65,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99395,
+    "price": 1.99276,
     "trend": {
      "W": "bear",
      "D": "bull",
-     "4H": "bull"
+     "4H": "bear"
     },
     "boxes": [
      {
@@ -2077,7 +2083,8 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Bearish structure"
      },
      {
       "tf": "4H",
@@ -2122,7 +2129,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bearish engulfing"
+      "why": "1H bearish engulfing"
      }
     ]
    },
@@ -2133,7 +2140,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.46572,
+    "price": 0.46548,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2275,7 +2282,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92844,
+    "price": 0.92757,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2414,8 +2421,8 @@
     "score": 10,
     "grade": "below D+",
     "where": "away",
-    "dist_pips": 296,
-    "price": 1.97484,
+    "dist_pips": 285,
+    "price": 1.97593,
     "trend": {
      "W": "bull",
      "D": "bull",
