@@ -1,32 +1,20 @@
 {
- "week_of": "2026-12-14",
- "label": "Week of 14 Dec",
- "updated": "2026-12-14T16:42:17Z",
+ "week_of": "2026-12-21",
+ "label": "Week of 21 Dec",
+ "updated": "2026-12-20T16:06:12Z",
  "yours": [],
  "claude": [
   {
-   "pair": "EURNZD",
-   "side": "sell",
+   "pair": "AUDNZD",
+   "side": "buy",
    "aois": [
     {
-     "lo": 2.009,
-     "hi": 2.015,
+     "lo": 1.204,
+     "hi": 1.2083,
      "tf": "W"
     }
    ],
-   "note": "Weekly range top; last week's candle rejected it. Daily is choppy, so wait for a 4H/1H shift lower"
-  },
-  {
-   "pair": "NZDCHF",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 0.4645,
-     "hi": 0.4677,
-     "tf": "W"
-    }
-   ],
-   "note": "Weekly downtrend, price back at the old weekly structure; wait for the daily push up to stall and shift lower"
+   "note": "Weekly uptrend (HH 1.2489, HL 1.1938), deep pullback into old resistance turned support; last week closed a weekly hammer here. Daily still down, so wait for a 1H/2H shift up at the zone and an engulfing"
   },
   {
    "pair": "EURCHF",
@@ -43,86 +31,20 @@
      "tf": "D"
     }
    ],
-   "note": "Weekly and daily now bullish after breaking last week's sell zone; buy a pullback into old resistance turned support"
+   "note": "Weekly and daily up; price 11 pips above the zone after a down week. Wait for the touch, a closed W/D/4H rejection and a 1H shift up"
   },
   {
-   "pair": "GBPAUD",
+   "pair": "EURNZD",
    "side": "sell",
    "aois": [
     {
-     "lo": 2.0044,
-     "hi": 2.01,
+     "lo": 2.009,
+     "hi": 2.015,
      "tf": "W"
     }
    ],
-   "note": "Weekly downtrend retracing; alert only, needs the daily to turn down at the zone"
+   "note": "Zone rejected last week (high 2.0142) and Friday closed below the daily higher low 1.9964, so the daily turned down. Price 85 pips under the zone: sell only on a pullback toward it with a 1H shift down, don't chase"
   }
  ],
- "final": [
-  {
-   "pair": "EURNZD",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 2.009,
-     "hi": 2.015,
-     "tf": "W"
-    }
-   ],
-   "from": [
-    "claude"
-   ],
-   "note": "Weekly range top; last week's candle rejected it. Daily is choppy, so wait for a 4H/1H shift lower"
-  },
-  {
-   "pair": "NZDCHF",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 0.4645,
-     "hi": 0.4677,
-     "tf": "W"
-    }
-   ],
-   "from": [
-    "claude"
-   ],
-   "note": "Weekly downtrend, price back at the old weekly structure; wait for the daily push up to stall and shift lower"
-  },
-  {
-   "pair": "EURCHF",
-   "side": "buy",
-   "aois": [
-    {
-     "lo": 0.9224,
-     "hi": 0.9262,
-     "tf": "W"
-    },
-    {
-     "lo": 0.9257,
-     "hi": 0.9262,
-     "tf": "D"
-    }
-   ],
-   "from": [
-    "claude"
-   ],
-   "note": "Weekly and daily now bullish after breaking last week's sell zone; buy a pullback into old resistance turned support"
-  },
-  {
-   "pair": "GBPAUD",
-   "side": "sell",
-   "aois": [
-    {
-     "lo": 2.0044,
-     "hi": 2.01,
-     "tf": "W"
-    }
-   ],
-   "from": [
-    "claude"
-   ],
-   "note": "Weekly downtrend retracing; alert only, needs the daily to turn down at the zone"
-  }
- ]
+ "final": []
 }
