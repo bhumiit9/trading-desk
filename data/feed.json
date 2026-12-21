@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:05:36Z",
+ "updated": "2026-12-21T10:05:25Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-21T09:05:36Z"
+  "checked_at": "2026-12-21T10:05:25Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-21T09:05:36Z",
+  "at": "2026-12-21T10:05:25Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
-    "score": 50,
+    "score": 55,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.20993,
+    "price": 1.20958,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2001,7 +2001,8 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (1.2085) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2048,11 +2049,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 40,
+    "score": 50,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92804,
+    "price": 0.92864,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2149,7 +2150,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "morning star"
      },
      {
       "tf": "4H",
@@ -2181,7 +2183,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "1H morning star"
+      "why": "4H bullish engulfing"
      }
     ]
    },
@@ -2192,7 +2194,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99487,
+    "price": 1.99565,
     "trend": {
      "W": "bear",
      "D": "bull",
