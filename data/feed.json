@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:05:25Z",
+ "updated": "2026-12-21T08:05:23Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-21T07:05:25Z"
+  "checked_at": "2026-12-21T08:05:23Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-21T07:05:25Z",
+  "at": "2026-12-21T08:05:23Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
@@ -1910,7 +1910,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.20782,
+    "price": 1.2086,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2048,11 +2048,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 20,
+    "score": 40,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92707,
+    "price": 0.92758,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2173,13 +2173,15 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "1H body closed above 0.92705"
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "1H morning star"
      }
     ]
    },
@@ -2190,7 +2192,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99344,
+    "price": 1.9919,
     "trend": {
      "W": "bear",
      "D": "bull",
