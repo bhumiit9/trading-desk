@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:05:20Z",
+ "updated": "2026-12-21T21:02:40Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-21T16:05:20Z"
+  "checked_at": "2026-12-21T21:02:40Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-21T16:05:20Z",
+  "at": "2026-12-21T21:02:40Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
-    "score": 50,
+    "score": 45,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.20915,
+    "price": 1.20907,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2001,14 +2001,14 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (1.2085) and closed on the trade side"
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bullish engulfing (5 bodies)"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2048,11 +2048,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 50,
+    "score": 30,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 0.92747,
+    "price": 0.92686,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2174,15 +2174,13 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": true,
-      "why": "1H body closed above 0.92705"
+      "ok": false
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "4H bullish engulfing"
+      "ok": false
      }
     ]
    },
@@ -2193,7 +2191,7 @@
     "grade": "D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99515,
+    "price": 1.99283,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2326,7 +2324,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bearish engulfing"
+      "why": "4H evening star"
      }
     ]
    }
