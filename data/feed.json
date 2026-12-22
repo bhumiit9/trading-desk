@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:05:24Z",
+ "updated": "2026-12-22T18:15:03Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-22T16:05:24Z"
+  "checked_at": "2026-12-22T18:15:03Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-22T16:05:24Z",
+  "at": "2026-12-22T18:15:03Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
@@ -1910,7 +1910,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.20778,
+    "price": 1.20674,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2044,11 +2044,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 25,
+    "score": 30,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92473,
+    "price": 0.92529,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2164,7 +2164,8 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Round number 0.925 inside the AOI was rejected"
      },
      {
       "tf": "Entry",
@@ -2187,7 +2188,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98766,
+    "price": 1.98674,
     "trend": {
      "W": "bear",
      "D": "bull",
