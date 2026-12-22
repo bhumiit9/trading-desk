@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:05:26Z",
+ "updated": "2026-12-22T11:05:41Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-22T10:05:26Z"
+  "checked_at": "2026-12-22T11:05:41Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-22T10:05:26Z",
+  "at": "2026-12-22T11:05:41Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
     "score": 30,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.20841,
+    "price": 1.20861,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2048,9 +2048,9 @@
     "side": "buy",
     "score": 25,
     "grade": "below D+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 0.92668,
+    "price": 0.92567,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2105,7 +2105,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Today or yesterday's candle reached the AOI 0.92240-0.92620"
+      "why": "Price is in the AOI 0.92240-0.92620"
      },
      {
       "tf": "D",
@@ -2189,7 +2189,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99202,
+    "price": 1.9894,
     "trend": {
      "W": "bear",
      "D": "bull",
