@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:02:40Z",
+ "updated": "2026-12-22T04:05:23Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-21T21:02:40Z"
+  "checked_at": "2026-12-22T04:05:23Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-21T21:02:40Z",
+  "at": "2026-12-22T04:05:23Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
-    "score": 45,
+    "score": 35,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.20907,
+    "price": 1.20917,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1976,8 +1976,7 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "morning star"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2002,7 +2001,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.2085) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (1.2086) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2048,11 +2047,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 30,
+    "score": 25,
     "grade": "below D+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 0.92686,
+    "price": 0.92605,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2107,13 +2106,14 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Today or yesterday's candle reached the AOI 0.92240-0.92620"
+      "why": "Price is in the AOI 0.92240-0.92620"
      },
      {
       "tf": "D",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (0.9262) and closed on the trade side"
      },
      {
       "tf": "D",
@@ -2149,8 +2149,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "morning star"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2187,11 +2186,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 70,
-    "grade": "D+",
+    "score": 50,
+    "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.99283,
+    "price": 1.99381,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2252,15 +2251,13 @@
       "tf": "D",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.9989) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "multiple rejections"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2309,8 +2306,7 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": true,
-      "why": "Round number 2.01 inside the AOI was rejected"
+      "ok": false
      },
      {
       "tf": "Entry",
