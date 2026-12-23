@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:05:23Z",
+ "updated": "2026-12-23T18:11:23Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-23T15:05:23Z"
+  "checked_at": "2026-12-23T18:11:23Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-23T15:05:23Z",
+  "at": "2026-12-23T18:11:23Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
-    "score": 40,
+    "score": 45,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.20961,
+    "price": 1.20981,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2000,14 +2000,15 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (1.2085) and closed on the trade side"
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bullish engulfing (1 bodies)"
+      "why": "bullish engulfing (2 bodies)"
      },
      {
       "tf": "4H",
@@ -2051,7 +2052,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92503,
+    "price": 0.9243,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2193,7 +2194,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98907,
+    "price": 1.98674,
     "trend": {
      "W": "bear",
      "D": "bull",
