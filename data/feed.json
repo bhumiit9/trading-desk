@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:11:23Z",
+ "updated": "2026-12-24T04:05:31Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-23T18:11:23Z"
+  "checked_at": "2026-12-24T04:05:31Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-23T18:11:23Z",
+  "at": "2026-12-24T04:05:32Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
-    "score": 45,
+    "score": 50,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.20981,
+    "price": 1.20974,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1976,7 +1976,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bullish engulfing (1 bodies)"
      },
      {
       "tf": "D",
@@ -2001,14 +2002,14 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.2085) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (1.2086) and closed on the trade side"
      },
      {
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bullish engulfing (2 bodies)"
+      "why": "hammer/pin bar"
      },
      {
       "tf": "4H",
@@ -2026,8 +2027,7 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": true,
-      "why": "Round number 1.205 inside the AOI was rejected"
+      "ok": false
      },
      {
       "tf": "Entry",
@@ -2048,11 +2048,11 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 55,
+    "score": 45,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.9243,
+    "price": 0.92335,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2151,8 +2151,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bullish engulfing (1 bodies)"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2194,7 +2193,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98674,
+    "price": 1.98398,
     "trend": {
      "W": "bear",
      "D": "bull",
