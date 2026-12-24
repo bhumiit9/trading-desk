@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:05:22Z",
+ "updated": "2026-12-24T17:57:18Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-24T16:05:22Z"
+  "checked_at": "2026-12-24T17:57:18Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-24T16:05:22Z",
+  "at": "2026-12-24T17:57:18Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
     "score": 35,
     "grade": "below D+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 1.20953,
+    "price": 1.20858,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2050,7 +2050,7 @@
     "grade": "D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92349,
+    "price": 0.92336,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2194,7 +2194,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.9861,
+    "price": 1.98542,
     "trend": {
      "W": "bear",
      "D": "bull",
