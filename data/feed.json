@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:05:22Z",
+ "updated": "2026-12-25T14:05:21Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-25T13:05:22Z"
+  "checked_at": "2026-12-25T14:05:21Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-25T13:05:22Z",
+  "at": "2026-12-25T14:05:22Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
@@ -1910,7 +1910,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.20815,
+    "price": 1.20713,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2046,15 +2046,15 @@
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 60,
+    "score": 45,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92492,
+    "price": 0.92585,
     "trend": {
      "W": "bear",
      "D": "bull",
-     "4H": "bull"
+     "4H": "bear"
     },
     "boxes": [
      {
@@ -2135,8 +2135,7 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": true,
-      "why": "Bullish structure"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2154,8 +2153,7 @@
       "tf": "4H",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": true,
-      "why": "PSP 0.92436 was rejected"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2167,7 +2165,8 @@
       "tf": "Entry",
       "name": "Round number level",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Round number 0.925 inside the AOI was rejected"
      },
      {
       "tf": "Entry",
@@ -2192,7 +2191,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98402,
+    "price": 1.98192,
     "trend": {
      "W": "bear",
      "D": "bull",
