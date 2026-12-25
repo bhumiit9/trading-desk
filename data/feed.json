@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:05:19Z",
+ "updated": "2026-12-25T12:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-25T11:05:19Z"
+  "checked_at": "2026-12-25T12:05:19Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-25T11:05:19Z",
+  "at": "2026-12-25T12:05:19Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
@@ -1910,7 +1910,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.20709,
+    "price": 1.20788,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2050,7 +2050,7 @@
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92404,
+    "price": 0.92424,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2174,7 +2174,7 @@
       "name": "Shift of structure",
       "pts": 10,
       "ok": true,
-      "why": "1H body closed above 0.92488"
+      "why": "2H body closed above 0.92488"
      },
      {
       "tf": "Entry",
@@ -2192,7 +2192,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98264,
+    "price": 1.9836,
     "trend": {
      "W": "bear",
      "D": "bull",
