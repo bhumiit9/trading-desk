@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:05:23Z",
+ "updated": "2026-12-25T10:05:26Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-25T09:05:23Z"
+  "checked_at": "2026-12-25T10:05:26Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-25T09:05:23Z",
+  "at": "2026-12-25T10:05:26Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
@@ -1910,7 +1910,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.2089,
+    "price": 1.20866,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -2039,22 +2039,22 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "4H morning star"
+      "why": "2H bullish engulfing"
      }
     ]
    },
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 40,
+    "score": 60,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92431,
+    "price": 0.92401,
     "trend": {
      "W": "bear",
      "D": "bull",
-     "4H": "bear"
+     "4H": "bull"
     },
     "boxes": [
      {
@@ -2135,7 +2135,8 @@
       "tf": "4H",
       "name": "In favor",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "Bullish structure"
      },
      {
       "tf": "4H",
@@ -2153,7 +2154,8 @@
       "tf": "4H",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "PSP 0.92436 was rejected"
      },
      {
       "tf": "4H",
@@ -2179,7 +2181,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "4H bullish engulfing"
+      "why": "2H bullish engulfing"
      }
     ]
    },
@@ -2190,7 +2192,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98575,
+    "price": 1.98552,
     "trend": {
      "W": "bear",
      "D": "bull",
