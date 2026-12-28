@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:34:15Z",
+ "updated": "2026-12-28T23:22:29Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1895,13 +1895,13 @@
  ],
  "morning_sent": "2026-12-18",
  "watch": {
-  "week_of": "2026-12-21",
+  "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-28T16:05:41Z"
+  "checked_at": "2026-12-28T23:22:29Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-28T17:34:15Z",
+  "at": "2026-12-28T23:22:30Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
@@ -1910,7 +1910,7 @@
     "grade": "C+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10429,
+    "price": 1.10475,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1982,7 +1982,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bullish engulfing (1 bodies)"
+      "why": "hammer/pin bar"
      },
      {
       "tf": "D",
@@ -2013,7 +2013,7 @@
       "name": "Candle rejection",
       "pts": 10,
       "ok": true,
-      "why": "bullish engulfing (1 bodies)"
+      "why": "bullish engulfing (3 bodies)"
      },
      {
       "tf": "4H",
@@ -2055,7 +2055,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98517,
+    "price": 1.98367,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2185,7 +2185,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bearish engulfing"
+      "why": "4H bearish engulfing"
      }
     ]
    }
