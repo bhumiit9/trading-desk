@@ -1,49 +1,37 @@
 {
- "week_of": "2026-12-21",
- "label": "Week of 21 Dec",
- "updated": "2026-12-20T16:06:12Z",
+ "week_of": "2026-12-28",
+ "label": "Week of 28 Dec",
+ "updated": "2026-12-28T17:34:15Z",
  "yours": [],
  "claude": [
   {
-   "pair": "AUDNZD",
+   "pair": "GBPCHF",
    "side": "buy",
    "aois": [
     {
-     "lo": 1.204,
-     "hi": 1.2083,
-     "tf": "W"
-    }
-   ],
-   "note": "Weekly uptrend (HH 1.2489, HL 1.1938), deep pullback into old resistance turned support; last week closed a weekly hammer here. Daily still down, so wait for a 1H/2H shift up at the zone and an engulfing"
-  },
-  {
-   "pair": "EURCHF",
-   "side": "buy",
-   "aois": [
-    {
-     "lo": 0.9224,
-     "hi": 0.9262,
+     "lo": 1.1028,
+     "hi": 1.1086,
      "tf": "W"
     },
     {
-     "lo": 0.9257,
-     "hi": 0.9262,
+     "lo": 1.1037,
+     "hi": 1.1047,
      "tf": "D"
     }
    ],
-   "note": "Weekly and daily up; price 11 pips above the zone after a down week. Wait for the touch, a closed W/D/4H rejection and a 1H shift up"
+   "note": "Weekly and daily up (weekly HL 1.0953, daily HL 1.0899). Price has pulled back into old resistance and is in the zone, but 4H and 1H are still down. Wait for a 1H body close above 1.1054 and an engulfing, and take it only at 1:2 or better. A daily close below 1.1028 breaks the zone. The area was choppy from September to November"
   },
   {
    "pair": "EURNZD",
    "side": "sell",
    "aois": [
     {
-     "lo": 2.009,
-     "hi": 2.015,
-     "tf": "W"
+     "lo": 1.9924,
+     "hi": 1.9965,
+     "tf": "D"
     }
    ],
-   "note": "Zone rejected last week (high 2.0142) and Friday closed below the daily higher low 1.9964, so the daily turned down. Price 85 pips under the zone: sell only on a pullback toward it with a 1H shift down, don't chase"
+   "note": "Kept from last week with a nearer zone: old daily support that broke last week (5 body touches). Weekly, daily and 4H down. Monday's high 1.9910 turned 14 pips short of it. Sell only on a pullback into the zone with a 1H shift down, don't chase"
   }
  ],
  "final": []
