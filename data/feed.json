@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:57:40Z",
+ "updated": "2026-12-28T04:06:26Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-21",
   "pairs": {},
-  "checked_at": "2026-12-25T17:57:40Z"
+  "checked_at": "2026-12-28T04:06:26Z"
  },
  "conf": {
   "week_of": "2026-12-21",
-  "at": "2026-12-25T17:57:40Z",
+  "at": "2026-12-28T04:06:26Z",
   "items": {
    "AUDNZD buy": {
     "pair": "AUDNZD",
     "side": "buy",
-    "score": 35,
+    "score": 30,
     "grade": "below D+",
-    "where": "in",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.20746,
+    "price": 1.20911,
     "trend": {
      "W": "bear",
      "D": "bear",
@@ -1933,8 +1933,7 @@
       "tf": "W",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.2033) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "W",
@@ -1976,8 +1975,7 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "bullish engulfing (1 bodies)"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2007,7 +2005,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "bullish engulfing (2 bodies)"
      },
      {
       "tf": "4H",
@@ -2039,18 +2038,18 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bullish engulfing"
+      "why": "4H bullish engulfing"
      }
     ]
    },
    "EURCHF buy": {
     "pair": "EURCHF",
     "side": "buy",
-    "score": 45,
+    "score": 35,
     "grade": "below D+",
     "where": "in",
     "dist_pips": 0,
-    "price": 0.92505,
+    "price": 0.92314,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2117,7 +2116,8 @@
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "morning star"
      },
      {
       "tf": "D",
@@ -2172,26 +2172,24 @@
       "tf": "Entry",
       "name": "Shift of structure",
       "pts": 10,
-      "ok": true,
-      "why": "2H body closed above 0.92488"
+      "ok": false
      },
      {
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "2H bullish engulfing"
+      "ok": false
      }
     ]
    },
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 30,
+    "score": 25,
     "grade": "below D+",
-    "where": "reached",
-    "dist_pips": 0,
-    "price": 1.98332,
+    "where": "away",
+    "dist_pips": 199,
+    "price": 1.98914,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2209,14 +2207,14 @@
       "tf": "W",
       "name": "At or rejected the AOI",
       "pts": 10,
-      "ok": true,
-      "why": "This or last week's candle reached the AOI 2.00900-2.01500"
+      "ok": false
      },
      {
       "tf": "W",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (1.9849) and closed on the trade side"
      },
      {
       "tf": "W",
