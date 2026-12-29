@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:05:24Z",
+ "updated": "2026-12-29T20:26:30Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-29T16:05:24Z"
+  "checked_at": "2026-12-29T20:26:30Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-29T16:05:24Z",
+  "at": "2026-12-29T20:26:30Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
-    "score": 125,
+    "score": 120,
     "grade": "A+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10677,
+    "price": 1.10586,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2007,8 +2007,7 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.1065) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2060,7 +2059,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98469,
+    "price": 1.98182,
     "trend": {
      "W": "bear",
      "D": "bull",
