@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:05:24Z",
+ "updated": "2026-12-30T19:26:27Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-30T16:05:24Z"
+  "checked_at": "2026-12-30T19:26:27Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-30T16:05:24Z",
+  "at": "2026-12-30T19:26:27Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
-    "score": 100,
-    "grade": "A+",
+    "score": 90,
+    "grade": "B+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10323,
+    "price": 1.10301,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2013,8 +2013,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "hammer/pin bar"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2057,7 +2056,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.97894,
+    "price": 1.98251,
     "trend": {
      "W": "bear",
      "D": "bull",
