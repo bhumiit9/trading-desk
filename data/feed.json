@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:05:25Z",
+ "updated": "2026-12-31T06:05:23Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-31T05:05:25Z"
+  "checked_at": "2026-12-31T06:05:23Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-31T05:05:25Z",
+  "at": "2026-12-31T06:05:23Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
@@ -1910,7 +1910,7 @@
     "grade": "B+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10494,
+    "price": 1.1048,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2056,7 +2056,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.9817,
+    "price": 1.98165,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2186,7 +2186,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bearish engulfing"
+      "why": "4H bearish engulfing"
      }
     ]
    }
