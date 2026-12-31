@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:05:19Z",
+ "updated": "2026-12-31T20:11:31Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-31T16:05:19Z"
+  "checked_at": "2026-12-31T20:11:31Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-31T16:05:19Z",
+  "at": "2026-12-31T20:11:31Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
@@ -1910,7 +1910,7 @@
     "grade": "A+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10819,
+    "price": 1.10842,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2006,7 +2006,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.1058) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (1.1059) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2053,11 +2053,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 50,
+    "score": 45,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98011,
+    "price": 1.98121,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2149,8 +2149,7 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.9872) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "4H",
