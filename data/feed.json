@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:05:23Z",
+ "updated": "2026-12-31T14:05:36Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-31T13:05:23Z"
+  "checked_at": "2026-12-31T14:05:36Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-31T13:05:23Z",
+  "at": "2026-12-31T14:05:36Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
-    "score": 110,
+    "score": 100,
     "grade": "A+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10608,
+    "price": 1.10658,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2012,8 +2012,7 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "morning star"
+      "ok": false
      },
      {
       "tf": "4H",
@@ -2058,7 +2057,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98203,
+    "price": 1.9825,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2151,7 +2150,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.9874) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (1.9872) and closed on the trade side"
      },
      {
       "tf": "4H",
