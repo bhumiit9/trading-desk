@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:05:23Z",
+ "updated": "2026-12-31T11:05:19Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-31T10:05:23Z"
+  "checked_at": "2026-12-31T11:05:19Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-31T10:05:23Z",
+  "at": "2026-12-31T11:05:19Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
     "score": 110,
     "grade": "A+",
-    "where": "reached",
+    "where": "in",
     "dist_pips": 0,
-    "price": 1.10919,
+    "price": 1.10872,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1929,7 +1929,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "This or last week's candle reached the AOI 1.10280-1.10860"
+      "why": "Price is in the AOI 1.10280-1.10860"
      },
      {
       "tf": "W",
@@ -1968,7 +1968,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Today or yesterday's candle reached the AOI 1.10280-1.10860"
+      "why": "Price is in the AOI 1.10280-1.10860"
      },
      {
       "tf": "D",
@@ -2058,7 +2058,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98697,
+    "price": 1.98605,
     "trend": {
      "W": "bear",
      "D": "bull",
