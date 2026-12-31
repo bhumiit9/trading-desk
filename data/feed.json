@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:05:24Z",
+ "updated": "2026-12-31T10:05:23Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-31T09:05:24Z"
+  "checked_at": "2026-12-31T10:05:23Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-31T09:05:24Z",
+  "at": "2026-12-31T10:05:23Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
-    "score": 95,
-    "grade": "B+",
-    "where": "in",
+    "score": 110,
+    "grade": "A+",
+    "where": "reached",
     "dist_pips": 0,
-    "price": 1.10706,
+    "price": 1.10919,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1929,7 +1929,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 1.10280-1.10860"
+      "why": "This or last week's candle reached the AOI 1.10280-1.10860"
      },
      {
       "tf": "W",
@@ -1968,7 +1968,7 @@
       "name": "At or rejected the AOI",
       "pts": 10,
       "ok": true,
-      "why": "Price is in the AOI 1.10280-1.10860"
+      "why": "Today or yesterday's candle reached the AOI 1.10280-1.10860"
      },
      {
       "tf": "D",
@@ -2005,7 +2005,8 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (1.1058) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2018,7 +2019,8 @@
       "tf": "4H",
       "name": "PSP rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "PSP 1.1078 was rejected"
      },
      {
       "tf": "4H",
@@ -2052,11 +2054,11 @@
    "EURNZD sell": {
     "pair": "EURNZD",
     "side": "sell",
-    "score": 45,
+    "score": 50,
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98514,
+    "price": 1.98697,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2148,7 +2150,8 @@
       "tf": "4H",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": false
+      "ok": true,
+      "why": "Last closed candle touched the 50 EMA (1.9874) and closed on the trade side"
      },
      {
       "tf": "4H",
