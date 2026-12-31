@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:26:27Z",
+ "updated": "2026-12-31T04:05:30Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2026-12-30T19:26:27Z"
+  "checked_at": "2026-12-31T04:05:30Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2026-12-30T19:26:27Z",
+  "at": "2026-12-31T04:05:30Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
-    "score": 90,
+    "score": 95,
     "grade": "B+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10301,
+    "price": 1.10432,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -1974,15 +1974,13 @@
       "tf": "D",
       "name": "Touching the 50 EMA",
       "pts": 5,
-      "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.1047) and closed on the trade side"
+      "ok": false
      },
      {
       "tf": "D",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": true,
-      "why": "hammer/pin bar"
+      "ok": false
      },
      {
       "tf": "D",
@@ -2013,7 +2011,8 @@
       "tf": "4H",
       "name": "Candle rejection",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "morning star"
      },
      {
       "tf": "4H",
@@ -2045,7 +2044,8 @@
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": false
+      "ok": true,
+      "why": "4H morning star"
      }
     ]
    },
@@ -2056,7 +2056,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98251,
+    "price": 1.98177,
     "trend": {
      "W": "bear",
      "D": "bull",
