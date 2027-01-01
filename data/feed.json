@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:05:18Z",
+ "updated": "2027-01-01T12:05:17Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,11 +1897,11 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2027-01-01T11:05:18Z"
+  "checked_at": "2027-01-01T12:05:17Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2027-01-01T11:05:18Z",
+  "at": "2027-01-01T12:05:17Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
@@ -1910,7 +1910,7 @@
     "grade": "A+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10756,
+    "price": 1.10778,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2059,7 +2059,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98156,
+    "price": 1.98225,
     "trend": {
      "W": "bear",
      "D": "bull",
