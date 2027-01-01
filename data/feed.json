@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:05:19Z",
+ "updated": "2027-01-01T20:25:13Z",
  "week": {
   "label": "Week of 9 Nov"
  },
@@ -1897,20 +1897,20 @@
  "watch": {
   "week_of": "2026-12-28",
   "pairs": {},
-  "checked_at": "2027-01-01T16:05:19Z"
+  "checked_at": "2027-01-01T20:25:13Z"
  },
  "conf": {
   "week_of": "2026-12-28",
-  "at": "2027-01-01T16:05:19Z",
+  "at": "2027-01-01T20:25:13Z",
   "items": {
    "GBPCHF buy": {
     "pair": "GBPCHF",
     "side": "buy",
-    "score": 115,
+    "score": 105,
     "grade": "A+",
     "where": "in",
     "dist_pips": 0,
-    "price": 1.10743,
+    "price": 1.10734,
     "trend": {
      "W": "bull",
      "D": "bull",
@@ -2008,7 +2008,7 @@
       "name": "Touching the 50 EMA",
       "pts": 5,
       "ok": true,
-      "why": "Last closed candle touched the 50 EMA (1.1062) and closed on the trade side"
+      "why": "Last closed candle touched the 50 EMA (1.1063) and closed on the trade side"
      },
      {
       "tf": "4H",
@@ -2047,8 +2047,7 @@
       "tf": "Entry",
       "name": "Engulfing or morning/evening star",
       "pts": 10,
-      "ok": true,
-      "why": "1H bullish engulfing"
+      "ok": false
      }
     ]
    },
@@ -2059,7 +2058,7 @@
     "grade": "below D+",
     "where": "reached",
     "dist_pips": 0,
-    "price": 1.98216,
+    "price": 1.98214,
     "trend": {
      "W": "bear",
      "D": "bull",
@@ -2189,7 +2188,7 @@
       "name": "Engulfing or morning/evening star",
       "pts": 10,
       "ok": true,
-      "why": "2H bearish engulfing"
+      "why": "2H evening star"
      }
     ]
    }
